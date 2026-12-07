@@ -2532,28 +2532,47 @@ button[onclick*="Remove"] {
    ===================================== */
 
 /* الهاتف والأجهزة اللوحية */
+
+/* عرض لوحة التحكم كاملة على الهاتف */
 @media screen and (max-width: 1000px) {
 
-  /* إظهار لوحة البطاقات */
-  #home .mobile-dashboard {
+  #home .dashboard-wrap {
     display: block !important;
     width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    margin: 10px auto !important;
   }
 
-  /* إخفاء لوحة الصورة */
-  #home .dashboard-wrap {
+  #home .dashboard-canvas {
+    position: relative !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    aspect-ratio: 1648 / 928 !important;
+    overflow: hidden !important;
+  }
+
+  #home .dashboard-canvas > img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+   object-fit: fill !important;
+  }
+
+  #home .dash-hotspot {
+    position: absolute !important;
+    z-index: 5 !important;
+  }
+
+  #home .mobile-dashboard {
     display: none !important;
   }
 
-  /* إخفاء الإحصائيات القديمة */
   #home .live-stats {
     display: none !important;
-  }
-
-  /* التذييل */
-  #home .home-footer {
-    font-size: 12px;
-    text-align: center;
   }
 }
 
