@@ -3456,15 +3456,15 @@ if ('serviceWorker' in navigator) {
   font-weight:bold;
 }
 
-#home .home-footer{
-  text-align:center;
-  color:#78909f;
-  font-size:12px;
-  padding:12px;
+  #home .home-footer {
+    font-size: 12px !important;
+    text-align: center !important;
+  }
 }
 
 
 /* واجهة الهاتف الرئيسية */
+
 @media screen and (max-width: 650px) {
 
   #home {
@@ -3475,7 +3475,6 @@ if ('serviceWorker' in navigator) {
     overflow-x: hidden !important;
   }
 
-  /* إظهار واجهة الهاتف */
   #home .mobile-dashboard {
     display: block !important;
     width: 100% !important;
@@ -3483,12 +3482,69 @@ if ('serviceWorker' in navigator) {
     margin: 10px auto !important;
     padding: 12px !important;
     box-sizing: border-box !important;
+    background: #fff !important;
+    border-radius: 16px !important;
   }
 
-  /* إخفاء لوحة الكمبيوتر */
- #home .dashboard-wrap {
-  display: block !important;
-}
+  #home .mobile-date {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 6px !important;
+    padding: 16px !important;
+    margin-bottom: 14px !important;
+    background: linear-gradient(135deg, #123b65, #087fa8) !important;
+    color: white !important;
+    border-radius: 12px !important;
+  }
+
+  #home .mobile-card-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    width: 100% !important;
+  }
+
+  #home .mobile-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-width: 0 !important;
+    min-height: 110px !important;
+    padding: 12px 5px !important;
+    box-sizing: border-box !important;
+    background: #f0f7fa !important;
+    border: 1px solid #d6e7ed !important;
+    border-radius: 14px !important;
+    color: #123b65 !important;
+    font-weight: bold !important;
+    font-family: inherit !important;
+    font-size: 13px !important;
+    white-space: normal !important;
+  }
+
+  #home .mobile-icon {
+    font-size: 27px !important;
+  }
+
+  #home .mobile-logout {
+    display: block !important;
+    width: 100% !important;
+    margin-top: 14px !important;
+    padding: 13px !important;
+    border: 0 !important;
+    border-radius: 12px !important;
+    background: #b42318 !important;
+    color: white !important;
+    font-weight: bold !important;
+  }
+
+  #home .dashboard-wrap {
+    display: none !important;
+  }
+
   #home .live-stats {
     display: none !important;
   }
@@ -3498,6 +3554,7 @@ if ('serviceWorker' in navigator) {
     text-align: center !important;
   }
 }
+
 /* زر استعمال الزمن أسفل لوحة التحكم */
 #home .schedule-shortcut {
   display: none;
