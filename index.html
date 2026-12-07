@@ -3460,69 +3460,30 @@ if ('serviceWorker' in navigator) {
 }
 
 
-
-/* لوحة التحكم الأصلية على الهاتف */
+/* واجهة الهاتف الرئيسية */
 @media screen and (max-width: 650px) {
 
   #home {
-    padding: 5px !important;
+    padding: 8px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
   }
 
-  /* إخفاء البطاقات البديلة */
+  /* إظهار واجهة الهاتف */
   #home .mobile-dashboard {
-    display: none !important;
-  }
-
-  /* السماح بالتمرير الأفقي */
-  #home .dashboard-wrap {
     display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     margin: 10px auto !important;
-    padding: 0 !important;
-    overflow-x: auto !important;
-    overflow-y: hidden !important;
-    border-radius: 10px;
-    -webkit-overflow-scrolling: touch;
-    touch-action: pan-x pan-y;
+    padding: 12px !important;
+    box-sizing: border-box !important;
   }
 
-  /* تكبير الصورة الأصلية */
-  #home .dashboard-canvas {
-    position: relative !important;
-    width: 200vw !important;
-    min-width: 200vw !important;
-    max-width: none !important;
-    aspect-ratio: 1648 / 928 !important;
-    overflow: hidden !important;
-  }
-
-  #home .dashboard-canvas > img {
-    position: absolute !important;
-    inset: 0 !important;
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: fill !important;
-  }
-
-  /* الحفاظ على مواقع الأزرار فوق الصورة */
-  #home .dash-hotspot {
-    position: absolute !important;
-    z-index: 5 !important;
-  }
-
-  #home .logout-hotspot {
-    left: 86% !important;
-    top: 82% !important;
-    width: 13% !important;
-    height: 8% !important;
-    z-index: 20 !important;
-  }
-
-  #home .nav-requests {
-    font-size: 14px !important;
-    border-radius: 8px !important;
+  /* إخفاء لوحة الكمبيوتر */
+  #home .dashboard-wrap {
+    display: none !important;
   }
 
   #home .live-stats {
@@ -3530,12 +3491,10 @@ if ('serviceWorker' in navigator) {
   }
 
   #home .home-footer {
-    font-size: 12px;
-    text-align: center;
+    font-size: 12px !important;
+    text-align: center !important;
   }
 }
-
-
 /* زر استعمال الزمن أسفل لوحة التحكم */
 #home .schedule-shortcut {
   display: none;
@@ -3675,9 +3634,8 @@ if ('serviceWorker' in navigator) {
 <!-- زر استعمال زمن المخبر -->
 
 
-<!-- لوحة التحكم الخاصة بالهاتف -->
-<div class="mobile-dashboard">
 
+  
   <div class="mobile-date">
     <strong id="mobileDateDay">مرحباً بك</strong>
     <span id="mobileDateFull"></span>
