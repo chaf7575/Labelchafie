@@ -3133,6 +3133,7 @@ if ('serviceWorker' in navigator) {
   }
 }
 </style> 
+  
 </head>
 <body>
 <script>
@@ -8416,6 +8417,118 @@ function printPurchaseList() {
           body { padding: 0; }
         }
       </style>
+      <style>
+@media screen and (max-width:768px) {
+
+  /* إلغاء العرض الكبير السابق */
+  #daily .official .tablewrap,
+  #requests .tablewrap {
+    width:100% !important;
+    max-width:100% !important;
+    overflow:visible !important;
+  }
+
+  #daily .official .tablewrap table,
+  #requests .tablewrap table {
+    display:block !important;
+    width:100% !important;
+    min-width:0 !important;
+    max-width:100% !important;
+    table-layout:auto !important;
+    overflow:visible !important;
+  }
+
+  /* تحويل رؤوس الجداول إلى بطاقات */
+  #daily .official thead,
+  #requests thead {
+    display:none !important;
+  }
+
+  #daily .official tbody,
+  #requests tbody {
+    display:block !important;
+    width:100% !important;
+  }
+
+  #daily .official tbody tr,
+  #requests tbody tr {
+    display:block !important;
+    width:100% !important;
+    margin-bottom:14px !important;
+    padding:8px !important;
+    background:#fff !important;
+    border:1px solid #d8e5ef !important;
+    border-radius:12px !important;
+    box-shadow:0 3px 10px #00000010 !important;
+  }
+
+  #daily .official tbody td,
+  #requests tbody td {
+    display:flex !important;
+    align-items:flex-start !important;
+    justify-content:space-between !important;
+    gap:8px !important;
+    width:100% !important;
+    min-width:0 !important;
+    padding:9px 5px !important;
+    border:0 !important;
+    border-bottom:1px solid #edf1f5 !important;
+    white-space:normal !important;
+    overflow-wrap:anywhere !important;
+    text-align:right !important;
+    font-size:13px !important;
+  }
+
+  #daily .official tbody td::before,
+  #requests tbody td::before {
+    flex:0 0 34% !important;
+    font-weight:bold !important;
+    color:#087eaa !important;
+  }
+
+  /* عناوين التقرير */
+  #daily .official tbody td:nth-child(1)::before {content:"الأستاذ";}
+  #daily .official tbody td:nth-child(2)::before {content:"القسم";}
+  #daily .official tbody td:nth-child(3)::before {content:"التاريخ";}
+  #daily .official tbody td:nth-child(4)::before {content:"الوقت";}
+  #daily .official tbody td:nth-child(5)::before {content:"التجربة";}
+  #daily .official tbody td:nth-child(6)::before {content:"الأدوات";}
+  #daily .official tbody td:nth-child(7)::before {content:"المواد الكيميائية";}
+  #daily .official tbody td:nth-child(8)::before {content:"إجراء";}
+  #daily .official tbody td:nth-child(9)::before {content:"ملاحظة";}
+
+  /* عناوين الطلبات */
+  #requests tbody td:nth-child(1)::before {content:"الأستاذ";}
+  #requests tbody td:nth-child(2)::before {content:"القسم";}
+  #requests tbody td:nth-child(3)::before {content:"تاريخ الطلب";}
+  #requests tbody td:nth-child(4)::before {content:"وقت الطلب";}
+  #requests tbody td:nth-child(5)::before {content:"التجربة أو النشاط";}
+  #requests tbody td:nth-child(6)::before {content:"الوسائل المطلوبة";}
+  #requests tbody td:nth-child(7)::before {content:"ملاحظة";}
+  #requests tbody td:nth-child(8)::before {content:"إجراء";}
+
+  #daily .official tbody td input,
+  #daily .official tbody td select,
+  #requests tbody td input,
+  #requests tbody td select {
+    min-width:0 !important;
+    max-width:65% !important;
+  }
+
+  #daily .official,
+  #requests .card {
+    width:100% !important;
+    max-width:100% !important;
+    overflow:hidden !important;
+    padding:10px !important;
+  }
+
+  #daily .official .signatures {
+    gap:4px !important;
+    font-size:11px !important;
+  }
+}
+</style>
     </head>
     <body>
       <h3>الجمهورية الجزائرية الديمقراطية الشعبية</h3>
