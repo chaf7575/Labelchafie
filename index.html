@@ -3555,7 +3555,31 @@ if ('serviceWorker' in navigator) {
     display: block;
   }
 }
-  
+/* تكبير لوحة التحكم لتملأ عرض الهاتف */
+@media screen and (max-width: 768px) {
+
+  #home .dashboard-wrap {
+    position: relative !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin: 10px 0 !important;
+    padding: 0 !important;
+  }
+
+  #home .dashboard-canvas {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 1648 / 928 !important;
+  }
+
+  #home .dashboard-canvas > img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: fill !important;
+  }
+}  
 </style>
 
 <div class="head">
