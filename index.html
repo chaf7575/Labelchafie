@@ -3664,48 +3664,67 @@ if ('serviceWorker' in navigator) {
   <span id="liveDateDay"></span>
   <span id="liveDateFull"></span>
 </div>
-    <!-- القائمة التفاعلية -->
-    <button class="dash-hotspot nav-home"
-      onclick="show('home')" title="الرئيسية"
-      aria-label="الرئيسية"></button>
 
-    <button class="dash-hotspot nav-daily"
-      onclick="show('daily')" title="التقارير اليومية"
-      aria-label="التقارير اليومية"></button>
+<!-- القائمة التفاعلية - نسخة مصححة -->
 
-    <button class="dash-hotspot nav-chem"
-      onclick="show('chemicals')" title="المحاليل الكيميائية"
-      aria-label="المحاليل الكيميائية"></button>
+<button type="button" class="dash-hotspot nav-home"
+  onclick="show('home')" title="الرئيسية"
+  aria-label="الرئيسية"></button>
 
-    <button class="dash-hotspot nav-requests"
-      onclick="show('requests')" title="الطلبات"
-      aria-label="الطلبات">
-      📨 الطلبات
-    </button>
+<button type="button" class="dash-hotspot nav-daily"
+  onclick="show('daily')" title="التقارير اليومية"
+  aria-label="التقارير اليومية"></button>
 
-    <button class="dash-hotspot nav-inventory"
-     onclick="alert('الزر يستقبل النقر')"
-      aria-label="الجرد والمخزون"></button>
+<button type="button" class="dash-hotspot nav-chem"
+  onclick="show('chemicals')" title="المحاليل الكيميائية"
+  aria-label="المحاليل الكيميائية"></button>
 
-    <button class="dash-hotspot nav-invoices"
-      onclick="show('invoices')" title="الفواتير والمشتريات"
-      aria-label="الفواتير والمشتريات"></button>
-
-    <button class="dash-hotspot nav-settings"
-      onclick="show('settings')" title="الإعدادات"
-      aria-label="الإعدادات"></button>
-
-    <button class="dash-hotspot nav-safety"
-      onclick="show('safety')" title="السلامة المخبرية"
-      aria-label="السلامة المخبرية"></button>
-<!-- زر تسجيل الخروج الأحمر -->
-<button
-  type="button"
-  class="dash-hotspot logout-hotspot"
-  onclick="logoutUser()"
-  title="تسجيل الخروج"
-  aria-label="تسجيل الخروج">
+<button type="button" class="dash-hotspot nav-requests"
+  onclick="show('requests')" title="الطلبات"
+  aria-label="الطلبات">
+  📨 الطلبات
 </button>
+
+<button type="button" class="dash-hotspot nav-inventory"
+  onclick="show('inventory')" title="الجرد والمخزون"
+  aria-label="الجرد والمخزون"></button>
+
+<button type="button" class="dash-hotspot nav-invoices"
+  onclick="show('invoices')" title="الفواتير والمشتريات"
+  aria-label="الفواتير والمشتريات"></button>
+
+<button type="button" class="dash-hotspot nav-settings"
+  onclick="show('settings')" title="الإعدادات"
+  aria-label="الإعدادات"></button>
+
+<button type="button" class="dash-hotspot nav-safety"
+  onclick="show('safety')" title="السلامة المخبرية"
+  aria-label="السلامة المخبرية"></button>
+
+<button type="button" class="dash-hotspot logout-hotspot"
+  onclick="logoutUser()" title="تسجيل الخروج"
+  aria-label="تسجيل الخروج"></button>
+
+<!-- البطاقات السفلية -->
+
+<button type="button" class="dash-hotspot quick-progress"
+  onclick="show('daily')" title="الطباعة والتقارير"
+  aria-label="الطباعة والتقارير"></button>
+
+<button type="button" class="dash-hotspot quick-schedule"
+  onclick="show('labSchedule')" title="استعمال زمن المخبر"
+  aria-label="استعمال زمن المخبر">
+  🗓️ استعمال الزمن
+</button>
+
+<button type="button" class="dash-hotspot quick-various"
+  onclick="show('various')" title="منوعات"
+  aria-label="منوعات"></button>
+
+<button type="button" class="dash-hotspot quick-audio"
+  onclick="show('other')" title="الصوتيات والسمعيات"
+  aria-label="الصوتيات والسمعيات"></button>
+
     <!-- الإحصائيات الحقيقية -->
   <div class="live-stats" style="display:none !important;">
       <div class="live-stat">
@@ -10309,6 +10328,7 @@ async function loadPurchaseList() {
         <span>المستشار</span>
         <span>المدير</span>
       </div>
+      
     </body>
     </html>
   `;
