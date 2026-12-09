@@ -2583,23 +2583,50 @@ button[onclick*="Remove"] {
   }
 }
 /* الحاسوب: الإبقاء على لوحة الصورة */
-@media screen and (min-width: 1001px) {
+@media screen and (max-width: 768px) {
   #home .dashboard-wrap {
     display: block !important;
-    width: 100%;
-    max-width: 1500px;
+    position: relative !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin: 10px 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
   }
 
   #home .dashboard-canvas {
-    width: 100%;
-    aspect-ratio: 1648 / 928;
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    aspect-ratio: 1648 / 928 !important;
+    overflow: hidden !important;
+  }
+
+  #home .dashboard-canvas > img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: fill !important;
+    display: block !important;
+  }
+
+  #home .dashboard-canvas .dash-hotspot {
+    position: absolute !important;
+    z-index: 5 !important;
   }
 
   #home .mobile-dashboard {
     display: none !important;
   }
-}
 
+  #home .live-stats {
+    display: none !important;
+  }
+}
 /* تحسين عرض المنصة على الهاتف */
 @media screen and (max-width: 768px) {
 
