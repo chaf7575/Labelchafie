@@ -3605,15 +3605,24 @@ if ('serviceWorker' in navigator) {
 
 
 /* الحاسوب */
-@media screen and (min-width: 1001px) {
+@media screen and (min-width: 769px) {
   #home .dashboard-wrap {
     display: block !important;
     position: relative !important;
     left: auto !important;
     transform: none !important;
-    width: 80% !important;
-    max-width: 900px !important;
+    width: 650px !important;
+    max-width: 90% !important;
     margin: 12px auto !important;
+  }
+
+  #home .dashboard-canvas {
+    width: 100% !important;
+  }
+
+  #home .dashboard-canvas > img {
+    width: 100% !important;
+    height: auto !important;
   }
 
   #home .mobile-dashboard {
@@ -3621,7 +3630,21 @@ if ('serviceWorker' in navigator) {
   }
 }
 
+/* إصلاح النقر على أزرار لوحة التحكم */
+#home .dashboard-canvas > img {
+  pointer-events: none !important;
+}
 
+#home .dashboard-canvas .dash-hotspot {
+  pointer-events: auto !important;
+  position: absolute !important;
+  z-index: 1000 !important;
+  cursor: pointer !important;
+}
+
+#home .dashboard-canvas .live-dashboard-date {
+  pointer-events: none !important;
+}
 </style>
 
 <div class="head">
