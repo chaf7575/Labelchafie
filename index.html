@@ -2535,38 +2535,34 @@ button[onclick*="Remove"] {
 
 /* تكبير لوحة التحكم الأصلية على الهاتف */
 @media screen and (max-width: 1000px) {
-
   #home .dashboard-wrap {
     display: block !important;
-    position: relative !important;
-    left: 50% !important;
-    transform: translateX(-50%) !important;
-
-  width: 100vw !important;
-    max-width: none !important;
-    min-width: 0 !important;
-
-    margin: 10px 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 10px auto !important;
     padding: 0 !important;
-    overflow: visible !important;
+    overflow: hidden !important;
+    position: relative !important;
+    left: auto !important;
+    transform: none !important;
   }
 
   #home .dashboard-canvas {
     position: relative !important;
     width: 100% !important;
-    max-width: none !important;
+    max-width: 100% !important;
     min-width: 0 !important;
     aspect-ratio: 1648 / 928 !important;
     overflow: hidden !important;
   }
 
   #home .dashboard-canvas > img {
-    display: block !important;
     position: absolute !important;
     inset: 0 !important;
     width: 100% !important;
     height: 100% !important;
     object-fit: fill !important;
+    display: block !important;
   }
 
   #home .dashboard-canvas .dash-hotspot {
@@ -2574,10 +2570,12 @@ button[onclick*="Remove"] {
     z-index: 5 !important;
   }
 
-  #home .mobile-dashboard {
-    display: none !important;
+  #home .live-dashboard-date {
+    position: absolute !important;
+    z-index: 30 !important;
   }
 
+  #home .mobile-dashboard,
   #home .live-stats {
     display: none !important;
   }
