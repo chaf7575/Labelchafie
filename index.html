@@ -177,6 +177,7 @@ th,td{
 th{background:#eaf0f6}
 
 .success{
+  background:#e8f7ee;
   padding:12px;
   border-radius:8px;
   margin-top:10px
@@ -357,7 +358,7 @@ input, select, textarea {
 }
 
 input:focus, select:focus, textarea:focus {
-    outline: none;
+  outline: none;
   border-color: var(--cyan);
   box-shadow: 0 0 0 3px rgba(39, 199, 232, .15);
 }
@@ -457,7 +458,7 @@ header {
     margin: 12px auto;
   }
 }
-
+ 
 /* القائمة على الكمبيوتر */
 #mainNav {
   display: flex !important;
@@ -537,7 +538,7 @@ header {
 
   .lab-welcome-badge {
     margin-right: 0;
-        width: 100%;
+    width: 100%;
     text-align: center;
   }
 } 
@@ -651,7 +652,7 @@ header > div {
     background-size: auto 200px;
   }
 } 
-
+  
 /* القائمة الاحترافية ثلاثية الأبعاد */
 #mainNav {
   display: flex;
@@ -717,7 +718,7 @@ header > div {
     min-height: 48px;
     padding: 10px 6px;
     font-size: 13px;
-      }
+  }
 }
 
 
@@ -897,7 +898,7 @@ table {
   border-spacing: 0;
   border-radius: 14px;
   overflow: hidden;
-    background: #ffffff;
+  background: #ffffff;
   box-shadow: 0 5px 18px rgba(20, 70, 110, .08);
 }
 
@@ -1077,7 +1078,7 @@ h2:hover, h3:hover {
     text-align: right;
   }
 }
-   /* =================================
+ /* =================================
    التصميم الاحترافي لمنصة المخبري
 ================================= */
 
@@ -1257,7 +1258,7 @@ tbody tr:hover {
 nav {
   background: linear-gradient(135deg, #123b5b, #126b91) !important;
   border-radius: 16px;
-    padding: 10px !important;
+  padding: 10px !important;
   box-shadow: 0 8px 22px rgba(15,55,85,.2);
 }
 
@@ -1437,7 +1438,7 @@ tbody td {
   padding: 11px 9px !important;
   border-bottom: 1px solid #e8eff5 !important;
   color: #29445a;
-    text-align: center;
+  text-align: center;
 }
 
 tbody tr:nth-child(even) {
@@ -1617,7 +1618,7 @@ header::after {
 
 header h1 {
   color: white !important;
-    font-weight: 900;
+  font-weight: 900;
   text-shadow: 0 3px 8px rgba(0,0,0,.2);
 }
 
@@ -1797,7 +1798,7 @@ button[onclick*="Remove"] {
 @keyframes microscopeFloat {
   0%, 100% { transform: translateY(0) rotate(0); }
   50% { transform: translateY(-5px) rotate(5deg); }
- }
+}
 
 /* حركة خفيفة للبطاقات */
 #home .card {
@@ -1823,7 +1824,7 @@ button[onclick*="Remove"] {
     transition: none !important;
   }
 }
-
+  
 /* =====================================
    الهوية البصرية الجديدة لمنصة المخبري
 ===================================== */
@@ -1977,7 +1978,7 @@ button[onclick*="Remove"] {
   flex-wrap: wrap;
   gap: 12px;
   padding: 16px 20px;
-    margin-top: 25px;
+  margin-top: 25px;
   border-radius: 16px;
   color: #175879;
   background: linear-gradient(100deg,#e4f5fb,#ffffff,#e0f8f5);
@@ -2043,7 +2044,7 @@ button[onclick*="Remove"] {
 #home .lab-flask:last-child {
   animation-delay: 1s;
 }
-
+  
 /* رسومات مخبرية دون رموز أو صور خارجية */
 
 #home .lab-welcome-art {
@@ -2155,9 +2156,10 @@ button[onclick*="Remove"] {
   border-radius: 20px;
   box-shadow: 0 10px 28px rgba(15,60,100,.18);
 }
-
+ 
 /* ===== الهوية البصرية البنفسجية والذهبية ===== */
-  #home {
+
+#home {
   --lab-purple: #6036a8;
   --lab-deep: #39205f;
   --lab-gold: #d9ad45;
@@ -2336,7 +2338,7 @@ button[onclick*="Remove"] {
 #home .lab-atom span {
   position: absolute;
   width: 13px;
-    height: 13px;
+  height: 13px;
   border-radius: 50%;
   background: #ffe5a1;
   top: 28px;
@@ -2516,7 +2518,7 @@ button[onclick*="Remove"] {
   font-weight: bold;
   font-size: clamp(10px, 1.1vw, 16px);
   line-height: 1.7;
-  } 
+} 
 
 /* واجهة الهاتف الجديدة */
 #home .mobile-dashboard {
@@ -2529,62 +2531,108 @@ button[onclick*="Remove"] {
    لوحة التحكم الأصلية على الهاتف
    ===================================== */
 
-/* الهاتف والأجهزة اللوحية */
-
-/* تكبير لوحة التحكم الأصلية على الهاتف */
 @media screen and (max-width: 1000px) {
+
+  /* إخفاء البطاقات المستقلة */
+#home .mobile-dashboard {
+  display: block !important;
+}
+
+  /* إطار الصورة */
   #home .dashboard-wrap {
     display: block !important;
+    position: relative !important;
     width: 100% !important;
     max-width: 100% !important;
-    margin: 10px auto !important;
+    margin: 12px auto !important;
     padding: 0 !important;
-    overflow: hidden !important;
-    position: relative !important;
-    left: auto !important;
-    transform: none !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    border-radius: 12px !important;
+    box-shadow: 0 5px 18px rgba(0,50,90,.15);
+    -webkit-overflow-scrolling: touch;
+    touch-action: auto;
+    scrollbar-width: thin;
+  }
+
+  /* تكبير مساحة اللوحة */
+#home .dashboard-canvas {
+  position: relative !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  aspect-ratio: 1648 / 928 !important;
+  overflow: hidden !important;
+  background: #dff5ff;
+}
+
+/* الصورة الأصلية */
+#home .dashboard-canvas > img {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+  /* المحافظة على أماكن الأزرار */
+  #home .dash-hotspot {
+    position: absolute !important;
+    z-index: 5;
+    cursor: pointer;
+  }
+
+  /* زر الطلبات */
+  #home .nav-requests {
+    font-size: 14px !important;
+    border-radius: 10px !important;
+  }
+
+  /* التاريخ */
+  #home .live-dashboard-date {
+    font-size: 13px !important;
+  }
+
+  /* زر تسجيل الخروج */
+  #home .logout-hotspot {
+    z-index: 20 !important;
+  }
+
+  /* إخفاء الإحصائيات غير المطلوبة */
+  #home .live-stats {
+    display: none !important;
+  }
+
+  /* التذييل */
+  #home .home-footer {
+    font-size: 12px;
+    text-align: center;
+  }
+}
+
+/* الحاسوب: لا تغيير في التصميم */
+@media screen and (min-width: 1001px) {
+  #home .dashboard-wrap {
+    width: 100%;
+    max-width: 1500px;
   }
 
   #home .dashboard-canvas {
-    position: relative !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-    aspect-ratio: 1648 / 928 !important;
-    overflow: hidden !important;
+    width: 100%;
+    aspect-ratio: 1648 / 928;
   }
 
-  #home .dashboard-canvas > img {
-    position: absolute !important;
-    inset: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: fill !important;
-    display: block !important;
-  }
-
-  #home .dashboard-canvas .dash-hotspot {
-    position: absolute !important;
-    z-index: 5 !important;
-  }
-
-  #home .live-dashboard-date {
-    position: absolute !important;
-    z-index: 30 !important;
-  }
-
-  #home .mobile-dashboard,
-  #home .live-stats {
+  #home .mobile-dashboard {
     display: none !important;
   }
 }
 
-/* تحسين عرض المنصة على الهاتف */
+/* تحسين عرض منصة المخبري على الهاتف */
 @media screen and (max-width: 768px) {
 
   html, body {
     width: 100% !important;
-    min-width: 0 !important;
     max-width: 100% !important;
     overflow-x: hidden !important;
     margin: 0 !important;
@@ -2594,9 +2642,8 @@ button[onclick*="Remove"] {
     box-sizing: border-box;
   }
 
-  .container, main, #mainContent {
+  .container {
     width: 100% !important;
-    min-width: 0 !important;
     max-width: 100% !important;
     padding: 10px !important;
     margin: 0 auto !important;
@@ -2620,12 +2667,25 @@ button[onclick*="Remove"] {
   input, select, textarea {
     max-width: 100%;
   }
+}
+@media screen and (max-width: 768px) {
+  html, body {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+  }
 
   body {
     zoom: 1 !important;
   }
-}
 
+  .container, main, #mainContent {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+}
 </style>
  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script> 
 <script>
@@ -2637,7 +2697,7 @@ const supabaseClient = window.supabase.createClient(
 );
 </script>
   <script src="https://cdn.jsdelivr.net/npm/mammoth@1.9.0/mammoth.browser.min.js"></script>
-
+  
 <style>
 /* الهوية البصرية لمنصة المخبري */
 :root {
@@ -2696,7 +2756,7 @@ button:hover {
 }
 
 /* حقول الإدخال */
- input, select, textarea {
+input, select, textarea {
   max-width: 100%;
   border: 1px solid #d5e1ed;
   border-radius: 10px;
@@ -2763,7 +2823,7 @@ td {
     display: none !important;
   }
 }
-
+  
 /* بطاقات الإحصائيات الاحترافية */
 .lab-dashboard-stats {
   display: grid !important;
@@ -2876,7 +2936,7 @@ td {
   #mainNav button {
     display: flex !important;
     width: 100% !important;
-        min-width: 0 !important;
+    min-width: 0 !important;
     min-height: 46px !important;
     padding: 12px !important;
     font-size: 15px !important;
@@ -2885,47 +2945,23 @@ td {
   }
 }
 
-/* عرض لوحة التحكم الأصلية كاملة على الهاتف */
 @media screen and (max-width: 768px) {
-
-  #home .dashboard-wrap {
-    display: block !important;
+  #home .dashboard-wrap,
+  #home .dashboard-canvas {
     width: 100% !important;
     max-width: 100% !important;
-    padding: 0 !important;
-    margin: 8px auto !important;
-    overflow: visible !important;
+    min-width: 0 !important;
   }
 
   #home .dashboard-canvas {
-    position: relative !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    aspect-ratio: 1648 / 928 !important;
-    overflow: hidden !important;
-  }
-
-  #home .dashboard-canvas > img {
-    display: block !important;
-    position: absolute !important;
-    inset: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: fill !important;
-  }
-
-  #home .dashboard-canvas .dash-hotspot {
-    position: absolute !important;
-    z-index: 5 !important;
+    aspect-ratio: auto !important;
+    height: auto !important;
   }
 
   #home .mobile-dashboard {
-    display: none !important;
-  }
-
-  #home .live-stats {
-    display: none !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
   }
 }
 </style>
@@ -3056,7 +3092,7 @@ if ('serviceWorker' in navigator) {
 
   #daily th, #daily td,
   #requests th, #requests td {
-        white-space: normal !important;
+    white-space: normal !important;
     overflow-wrap: anywhere !important;
     font-size: 12px !important;
     padding: 7px !important;
@@ -3070,34 +3106,6 @@ if ('serviceWorker' in navigator) {
   }
 }
 </style> 
- <style>
-@media screen and (max-width: 768px) and (orientation: landscape) {
-  html, body {
-    width: 100% !important;
-    min-height: 100vh !important;
-    height: auto !important;
-    overflow-x: auto !important;
-    overflow-y: auto !important;
-  }
-
-  body {
-    font-size: 14px !important;
-  }
-
-  #app, main, .main-content, .container {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    min-height: 100vh !important;
-    overflow: visible !important;
-  }
-
-  table {
-    max-width: none !important;
-  }
-}
-</style> 
-
 </head>
 <body>
 <script>
@@ -3134,9 +3142,13 @@ if ('serviceWorker' in navigator) {
 </button>
 <h1>🔬 منصة المخبري</h1>
 <div>متوسطة قايد أحمد – غليزان</div>
- <button id="menuToggle" onclick="toggleMainMenu()" aria-label="فتح القائمة">
+
+
+
+<button id="menuToggle" onclick="toggleMainMenu()" aria-label="فتح القائمة">
   ☰
 </button>
+
 
 <nav id="mainNav">
 
@@ -3194,14 +3206,12 @@ if ('serviceWorker' in navigator) {
     <svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4z M17 9a5 5 0 010 6 M19 6a9 9 0 010 12"/></svg>
     الصوتيات والسمعيات
   </button>
-
   <button onclick="show('teachers')">
     <svg viewBox="0 0 24 24">
       <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2 M9 11a4 4 0 100-8 4 4 0 000 8z M20 8v6 M23 11h-6"/>
     </svg>
     إدارة حسابات الأساتذة
   </button>
-
   <button onclick="show('settings')">
     <svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 100 8 4 4 0 000-8z M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M19 5l-2 2 M7 17l-2 2"/></svg>
     الإعدادات
@@ -3210,6 +3220,7 @@ if ('serviceWorker' in navigator) {
 </nav>
 
 </header>
+
 
 <div class="container">
  <section id="teachers" class="section">
@@ -3229,7 +3240,8 @@ if ('serviceWorker' in navigator) {
 
     <div id="teacherInviteResult"></div>
   </div>
-     <div class="card">
+
+  <div class="card">
     <h3>الأساتذة المسجلون</h3>
     <button onclick="loadTeachersList()">
       تحديث القائمة
@@ -3239,309 +3251,669 @@ if ('serviceWorker' in navigator) {
 
 </section> 
 
+
+
+
+
+
+<section id="home" class="section active">
+
 <style>
-/* =========================================
-   لوحة التحكم الأصلية - منصة المخبري
-   تصميم موحد للحاسوب والهاتف
-========================================= */
 
-#home {
-  direction: rtl;
-  padding: 12px;
-  background: #f1f7fb;
-  color: #173b55;
-  font-family: inherit;
-  box-sizing: border-box;
+
+#home{
+  direction:rtl;
+  padding:12px;
+  background:#f1f7fb;
+  color:#173b55;
+  font-family:inherit;
 }
 
-/* إطار الصورة */
-#home .dashboard-wrap {
-  display: block;
-  position: relative;
-  width: 100%;
-  max-width: 1500px;
-  margin: 12px auto;
-  padding: 0;
-  overflow: hidden;
-  border-radius: 18px;
-  box-shadow: 0 8px 28px rgba(0,50,90,.16);
+#home .dashboard-wrap{
+  width:100%;
+  max-width:1500px;
+  margin:12px auto;
+  overflow:hidden;
+  border-radius:18px;
+  box-shadow:0 8px 28px rgba(0,50,90,.16);
 }
 
-/* مساحة الصورة */
-#home .dashboard-canvas {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 1648 / 928;
-  overflow: hidden;
-  background: #dff5ff;
+#home .dashboard-canvas{
+  position:relative;
+  width:100%;
+  aspect-ratio:1648 / 928;
+  overflow:hidden;
+  background:#dff5ff;
 }
 
-/* الصورة الأصلية */
-#home .dashboard-canvas > img {
-  display: block;
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
+#home .dashboard-canvas>img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:fill;
+  display:block;
 }
 
-/* الأزرار الشفافة فوق الصورة */
-#home .dash-hotspot {
-  position: absolute;
-  z-index: 5;
-  display: block;
-  border: 0;
-  padding: 0;
-  margin: 0;
-  background: transparent;
-  cursor: pointer;
-  border-radius: 12px;
-  transition: .2s;
+#home .dash-hotspot{
+  position:absolute;
+  z-index:5;
+  display:block;
+  border:0;
+  padding:0;
+  margin:0;
+  background:transparent;
+  cursor:pointer;
+  border-radius:12px;
+  transition:.2s;
 }
 
-#home .dash-hotspot:hover {
-  background: rgba(255,255,255,.25);
-  box-shadow: inset 0 0 0 2px rgba(255,255,255,.8);
+#home .dash-hotspot:hover{
+  background:rgba(255,255,255,.25);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.8);
 }
 
-#home .dash-hotspot:focus-visible {
-  outline: 3px solid #ffcf48;
+#home .dash-hotspot:focus-visible{
+  outline:3px solid #ffcf48;
 }
 
 /* أزرار القائمة الجانبية */
-#home .nav-home {
-  right: .7%;
-  top: 20.5%;
-  width: 14%;
-  height: 8.5%;
+#home .nav-home{right:.7%;top:20.5%;width:14%;height:8.5%}
+#home .nav-daily{right:.7%;top:30%;width:14%;height:7.5%}
+#home .nav-chem{right:.7%;top:38.1%;width:14%;height:7.5%}
+#home .nav-requests{
+  right:.7%;top:46.5%;width:14%;height:7.5%;
+  background:rgba(7,84,119,.94);
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:inherit;
+  font-weight:bold;
+  font-size:clamp(8px,1.1vw,15px);
 }
-
-#home .nav-daily {
-  right: .7%;
-  top: 30%;
-  width: 14%;
-  height: 7.5%;
-}
-
-#home .nav-chem {
-  right: .7%;
-  top: 38.1%;
-  width: 14%;
-  height: 7.5%;
-}
-
-#home .nav-requests {
-  right: .7%;
-  top: 46.5%;
-  width: 14%;
-  height: 7.5%;
-  background: rgba(7,84,119,.94);
-  color: white;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: inherit;
-  font-weight: bold;
-  font-size: clamp(8px,1.1vw,15px);
-}
-
-#home .nav-inventory {
-  right: .7%;
-  top: 54.7%;
-  width: 14%;
-  height: 7.5%;
-}
-
-#home .nav-invoices {
-  right: .7%;
-  top: 63%;
-  width: 14%;
-  height: 7.5%;
-}
-
-#home .nav-settings {
-  right: .7%;
-  top: 70.5%;
-  width: 14%;
-  height: 7.5%;
-}
-
-#home .nav-safety {
-  right: .7%;
-  top: 76.8%;
-  width: 14%;
-  height: 7.5%;
-}
-
-/* زر تسجيل الخروج */
-#home .logout-hotspot {
-  left: 86%;
-  top: 82%;
-  width: 13%;
-  height: 8%;
-  z-index: 20;
-  background: transparent;
-}
-
-/* التاريخ فوق الصورة */
-#home .live-dashboard-date {
-  position: absolute;
-  left: 16%;
-  top: 4%;
-  width: 15%;
-  height: 10%;
-  z-index: 30;
-  background: rgba(0,65,95,.95);
-  color: white;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  border-radius: 8px;
-  font-weight: bold;
-  font-size: clamp(10px,1.1vw,16px);
-  line-height: 1.7;
-}
+#home .nav-inventory{right:.7%;top:54.7%;width:14%;height:7.5%}
+#home .nav-invoices{right:.7%;top:63%;width:14%;height:7.5%}
+#home .nav-settings{right:.7%;top:70.5%;width:14%;height:7.5%}
+#home .nav-safety{right:.7%;top:76.8%;width:14%;height:7.5%}
 
 /* الإحصائيات */
-  #home .live-stats {
-  position: absolute;
-  z-index: 4;
-  left: 1.7%;
-  top: 52.3%;
-  width: 81.5%;
-  height: 14.1%;
-  display: grid;
-  grid-template-columns: repeat(5,minmax(0,1fr));
-  gap: .7%;
+#home .live-stats{
+  position:absolute;
+  z-index:4;
+  left:1.7%;
+  top:52.3%;
+  width:81.5%;
+  height:14.1%;
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:.7%;
 }
 
-#home .live-stat {
-  min-width: 0;
-  border-radius: 12px;
-  background: rgba(255,255,255,.96);
-  border: 1px solid #c6eafa;
-  box-shadow: 0 4px 12px rgba(0,80,130,.16);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 3px;
-  color: #075477;
+#home .live-stat{
+  min-width:0;
+  border-radius:12px;
+  background:rgba(255,255,255,.96);
+  border:1px solid #c6eafa;
+  box-shadow:0 4px 12px rgba(0,80,130,.16);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:3px;
+  color:#075477;
 }
 
-#home .live-stat b {
-  font-size: clamp(12px,2.2vw,30px);
-  color: #087eae;
-  line-height: 1.3;
+#home .live-stat b{
+  font-size:clamp(12px,2.2vw,30px);
+  color:#087eae;
+  line-height:1.3;
 }
 
-#home .live-stat span {
-  font-size: clamp(7px,.9vw,13px);
-  font-weight: bold;
+#home .live-stat span{
+  font-size:clamp(7px,.9vw,13px);
+  font-weight:bold;
 }
 
-/* الأزرار السفلية */
-#home .quick-progress {
-  left: 1.8%;
-  top: 69%;
-  width: 19%;
-  height: 20.5%;
-}
+/* البطاقات الأربع أسفل الصورة */
+#home .quick-progress{left:1.8%;top:69%;width:19%;height:20.5%}
 
 #home .quick-schedule {
-  left: 22.4%;
-  top: 69%;
-  width: 19.1%;
-  height: 20.5%;
-  background: linear-gradient(135deg,#087fa8,#075477) !important;
-  border: 2px solid white !important;
-  border-radius: 14px !important;
-  color: white !important;
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-family: inherit;
-  font-size: clamp(10px,1.5vw,19px);
-  font-weight: bold;
-  box-shadow: 0 4px 12px rgba(0,0,0,.2);
+  left:22.4%;
+  top:69%;
+  width:19.1%;
+  height:20.5%;
+  background:linear-gradient(135deg,#087fa8,#075477) !important;
+  border:2px solid white !important;
+  border-radius:14px !important;
+  color:white !important;
+  display:flex !important;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-family:inherit;
+  font-size:clamp(10px,1.5vw,19px);
+  font-weight:bold;
+  box-shadow:0 4px 12px rgba(0,0,0,.2);
 }
 
-#home .quick-various {
-  left: 43.6%;
-  top: 69%;
-  width: 19.3%;
-  height: 20.5%;
-}
-
-#home .quick-audio {
-  left: 64.8%;
-  top: 69%;
-  width: 18.3%;
-  height: 20.5%;
-}
+#home .quick-various{left:43.6%;top:69%;width:19.3%;height:20.5%}
+#home .quick-audio{left:64.8%;top:69%;width:18.3%;height:20.5%}
 
 /* إشعار الطلبات */
-#home .home-notification {
-  max-width: 1500px;
-  margin: 18px auto;
-  background: linear-gradient(120deg,#e9faff,#fff);
-  border: 1px solid #b9e5f4;
-  border-right: 5px solid #0798bd;
-  border-radius: 15px;
-  padding: 16px;
-  box-shadow: 0 4px 14px rgba(0,70,100,.07);
+#home .home-notification{
+  max-width:1500px;
+  margin:18px auto;
+  background:linear-gradient(120deg,#e9faff,#fff);
+  border:1px solid #b9e5f4;
+  border-right:5px solid #0798bd;
+  border-radius:15px;
+  padding:16px;
+  box-shadow:0 4px 14px rgba(0,70,100,.07);
 }
 
-#home .home-notification button {
-  background: #087fa8;
-  color: white;
-  border: 0;
-  border-radius: 9px;
-  padding: 10px 18px;
-  cursor: pointer;
-  font-family: inherit;
-  font-weight: bold;
+#home .home-notification button{
+  background:#087fa8;
+  color:white;
+  border:0;
+  border-radius:9px;
+  padding:10px 18px;
+  cursor:pointer;
+  font-family:inherit;
+  font-weight:bold;
 }
 
-/* الواجهة البديلة للهاتف غير مستعملة */
-#home .mobile-dashboard {
-  display: none !important;
+#home .home-footer{
+  text-align:center;
+  color:#78909f;
+  font-size:12px;
+  padding:12px;
 }
 
-#home .schedule-shortcut {
-  display: none;
-}
 
-/* =========================================
-   الهاتف
-========================================= */
-@media screen and (max-width: 768px) {
+
+/* لوحة التحكم الأصلية على الهاتف */
+@media screen and (max-width: 650px) {
 
   #home {
-    width: 100%;
-    max-width: 100%;
-    padding: 8px;
-    overflow-x: hidden;
+    padding: 5px !important;
   }
 
-  /* إظهار الصورة الأصلية بعرض الشاشة */
-#home .dashboard-wrap {
+  /* إخفاء البطاقات البديلة */
+  #home .mobile-dashboard {
+    display: none !important;
+  }
+
+  /* السماح بالتمرير الأفقي */
+  #home .dashboard-wrap {
     display: block !important;
-    position: relative !important;
     width: 100% !important;
     max-width: 100% !important;
-    min-width: 0 !important;
-    margin: 8px auto !important;
+    margin: 10px auto !important;
     padding: 0 !important;
-    overflow: hidden !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
     border-radius: 10px;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
+  }
+
+  /* تكبير الصورة الأصلية */
+  #home .dashboard-canvas {
+    position: relative !important;
+    width: 200vw !important;
+    min-width: 200vw !important;
+    max-width: none !important;
+    aspect-ratio: 1648 / 928 !important;
+    overflow: hidden !important;
+  }
+
+  #home .dashboard-canvas > img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: fill !important;
+  }
+
+  /* الحفاظ على مواقع الأزرار فوق الصورة */
+  #home .dash-hotspot {
+    position: absolute !important;
+    z-index: 5 !important;
+  }
+
+  #home .logout-hotspot {
+    left: 86% !important;
+    top: 82% !important;
+    width: 13% !important;
+    height: 8% !important;
+    z-index: 20 !important;
+  }
+
+  #home .nav-requests {
+    font-size: 14px !important;
+    border-radius: 8px !important;
+  }
+
+  #home .live-stats {
+    display: none !important;
+  }
+
+  #home .home-footer {
+    font-size: 12px;
+    text-align: center;
+  }
 }
-  </label>
+
+
+/* زر استعمال الزمن أسفل لوحة التحكم */
+#home .schedule-shortcut {
+  display: none;
+  text-align: center;
+  margin: 12px auto;
+}
+
+#home .schedule-shortcut button {
+  background: linear-gradient(135deg, #087fa8, #075477);
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 13px 25px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 70, 100, .18);
+}
+
+@media screen and (max-width: 650px) {
+  #home .schedule-shortcut {
+    display: block;
+  }
+}
+  
+</style>
+
+<div class="head">
+  <div>
+    <h2>لوحة التحكم</h2>
+    <p class="small">مرحباً بك في منصة المخبري</p>
+  </div>
+</div>
+
+<div class="dashboard-wrap">
+  <div class="dashboard-canvas">
+
+   <img src="lab-dashboard.png"
+     alt="لوحة التحكم لمنصة المخبري"
+     loading="eager">
+<div id="liveDashboardDate" class="live-dashboard-date">
+  <span id="liveDateDay"></span>
+  <span id="liveDateFull"></span>
+</div>
+    <!-- القائمة التفاعلية -->
+    <button class="dash-hotspot nav-home"
+      onclick="show('home')" title="الرئيسية"
+      aria-label="الرئيسية"></button>
+
+    <button class="dash-hotspot nav-daily"
+      onclick="show('daily')" title="التقارير اليومية"
+      aria-label="التقارير اليومية"></button>
+
+    <button class="dash-hotspot nav-chem"
+      onclick="show('chemicals')" title="المحاليل الكيميائية"
+      aria-label="المحاليل الكيميائية"></button>
+
+    <button class="dash-hotspot nav-requests"
+      onclick="show('requests')" title="الطلبات"
+      aria-label="الطلبات">
+      📨 الطلبات
+    </button>
+
+    <button class="dash-hotspot nav-inventory"
+      onclick="show('inventory')" title="الجرد والمخزون"
+      aria-label="الجرد والمخزون"></button>
+
+    <button class="dash-hotspot nav-invoices"
+      onclick="show('invoices')" title="الفواتير والمشتريات"
+      aria-label="الفواتير والمشتريات"></button>
+
+    <button class="dash-hotspot nav-settings"
+      onclick="show('settings')" title="الإعدادات"
+      aria-label="الإعدادات"></button>
+
+    <button class="dash-hotspot nav-safety"
+      onclick="show('safety')" title="السلامة المخبرية"
+      aria-label="السلامة المخبرية"></button>
+<!-- زر تسجيل الخروج الأحمر -->
+<button
+  type="button"
+  class="dash-hotspot logout-hotspot"
+  onclick="logoutUser()"
+  title="تسجيل الخروج"
+  aria-label="تسجيل الخروج">
+</button>
+    <!-- الإحصائيات الحقيقية -->
+  <div class="live-stats" style="display:none !important;">
+      <div class="live-stat">
+        <b id="sInv">0</b>
+        <span>📦 العتاد والتجهيزات</span>
+      </div>
+      <div class="live-stat">
+        <b id="sChem">0</b>
+        <span>🧪 المواد الكيميائية</span>
+      </div>
+      <div class="live-stat">
+        <b id="sDaily">0</b>
+        <span>📋 التقارير اليومية</span>
+      </div>
+      <div class="live-stat">
+        <b id="sReq">0</b>
+        <span>📨 طلبات الأساتذة</span>
+      </div>
+      <div class="live-stat">
+        <b id="sProj">0</b>
+        <span>📊 المشاريع</span>
+      </div>
+    </div>
+
+   <!-- البطاقات السفلية -->
+<button class="dash-hotspot quick-progress"
+  onclick="show('daily')"
+  title="الطباعة والتقارير"
+  aria-label="الطباعة والتقارير"></button>
+
+
+<button class="dash-hotspot quick-schedule"
+  onclick="show('labSchedule')"
+  title="استعمال زمن المخبر"
+  aria-label="استعمال زمن المخبر">🗓️ استعمال الزمن</button>
+
+<button class="dash-hotspot quick-various"
+  onclick="show('chemicals')"
+  title="المحاليل الكيميائية"
+  aria-label="المحاليل الكيميائية"></button>
+
+<button class="dash-hotspot quick-audio"
+  onclick="show('settings')"
+  title="معلومات المؤسسة والاتصال"
+  aria-label="معلومات المؤسسة والاتصال"></button>
+
+  </div>
+</div>
+
+<!-- زر استعمال زمن المخبر -->
+
+
+<!-- لوحة التحكم الخاصة بالهاتف -->
+<div class="mobile-dashboard">
+
+  <div class="mobile-date">
+    <strong id="mobileDateDay">مرحباً بك</strong>
+    <span id="mobileDateFull"></span>
+  </div>
+
+  <div class="mobile-card-grid">
+
+    <button class="mobile-card" onclick="show('home')">
+      <span class="mobile-icon">🏠</span>
+      الرئيسية
+    </button>
+
+    <button class="mobile-card" onclick="show('daily')">
+      <span class="mobile-icon">📋</span>
+      التقارير اليومية
+    </button>
+
+    <button class="mobile-card" onclick="show('chemicals')">
+      <span class="mobile-icon">🧪</span>
+      المحاليل الكيميائية
+    </button>
+
+    <button class="mobile-card" onclick="show('requests')">
+      <span class="mobile-icon">📨</span>
+      طلبات الأساتذة
+    </button>
+
+    <button class="mobile-card" onclick="show('inventory')">
+      <span class="mobile-icon">📦</span>
+      الجرد والمخزون
+    </button>
+
+    <button class="mobile-card" onclick="show('invoices')">
+      <span class="mobile-icon">🧾</span>
+      الفواتير والمشتريات
+    </button>
+
+    <button class="mobile-card" onclick="show('labSchedule')">
+      <span class="mobile-icon">🗓️</span>
+      استعمال زمن المخبر
+    </button>
+
+    <button class="mobile-card" onclick="show('settings')">
+      <span class="mobile-icon">⚙️</span>
+      الإعدادات
+    </button>
+
+    <button class="mobile-card" onclick="show('safety')">
+      <span class="mobile-icon">🛡️</span>
+      السلامة المخبرية
+    </button>
+
+  </div>
+
+  <button class="mobile-logout" onclick="logoutUser()">
+    🚪 تسجيل الخروج
+  </button>
+
+</div>
+
+<script>
+(function () {
+  function updateMobileDate() {
+    const now = new Date();
+
+    const day = document.getElementById('mobileDateDay');
+    const full = document.getElementById('mobileDateFull');
+
+    if (day) {
+      day.textContent = now.toLocaleDateString('ar-DZ', {
+        weekday: 'long'
+      });
+    }
+
+    if (full) {
+      full.textContent = now.toLocaleDateString('ar-DZ', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+      });
+    }
+  }
+
+  updateMobileDate();
+})();
+</script>
+
+<!-- إشعار الطلبات -->
+<div id="requestsNotification" class="home-notification">
+  <div style="display:flex;align-items:center;gap:12px">
+    <div style="font-size:30px">🔔</div>
+    <div>
+      <h3 style="margin:0 0 6px">طلبات الأساتذة</h3>
+      <p id="requestsNotificationText" style="margin:0">
+        جارٍ التحقق من الطلبات...
+      </p>
+    </div>
+  </div>
+
+  <button onclick="show('requests')" style="margin-top:13px">
+    📨 عرض الطلبات
+  </button>
+</div>
+
+<div class="home-footer">
+  منصة المخبري — متوسطة قايد أحمد – غليزان
+</div>
+
+</section>
+
+<section id="inventory" class="section">
+
+<div class="head">
+
+<div>
+<h2>📦 الجرد</h2>
+<p class="small">ست فئات منفصلة.</p>
+</div>
+
+<div class="actions">
+<button class="primary" onclick="toggle('invForm')">
+➕ إضافة
+</button>
+
+<button onclick="printSec('inventory')">
+🖨️ طباعة
+</button>
+</div>
+
+</div>
+
+<div id="cats" class="cats"></div>
+
+<div id="invForm" class="card hidden">
+
+<div class="grid">
+
+<label>
+رقم الجرد
+<input id="ino">
+</label>
+
+<label>
+اسم التجهيز
+<input id="iname">
+</label>
+
+<label>
+الفئة
+<select id="icat"></select>
+</label>
+
+<label>
+الكمية
+<input id="iqty" type="number" min="0" value="1">
+</label>
+
+<label>
+الحالة
+<select id="icond">
+<option>جيد</option>
+<option>يحتاج صيانة</option>
+<option>معطل</option>
+</select>
+</label>
+
+<label>
+المكان
+<input id="iloc">
+</label>
+
+<label>
+التاريخ
+<input id="idate" type="date">
+</label>
+
+<label>
+ملاحظات
+<textarea id="inote"></textarea>
+</label>
+
+</div>
+
+<div class="actions">
+
+<button class="primary" onclick="addInv()">
+💾 حفظ
+</button>
+
+<button onclick="toggle('invForm')">
+إلغاء
+</button>
+
+</div>
+
+</div>
+
+<div class="tablewrap">
+
+<table>
+
+<thead>
+<tr>
+<th>رقم</th>
+<th>التجهيز</th>
+<th>الفئة</th>
+<th>الكمية</th>
+<th>الحالة</th>
+<th>المكان</th>
+<th>التاريخ</th>
+<th class="no-print">إجراء</th>
+</tr>
+</thead>
+
+<tbody id="invBody"></tbody>
+
+</table>
+
+</div>
+
+</section>
+
+
+<section id="chemicals" class="section">
+
+<div class="head">
+
+<div>
+<h2>⚗️ المحاليل والمواد الكيميائية</h2>
+<p class="small">المتبقي يحسب آليًا.</p>
+</div>
+
+<div class="actions">
+
+<button class="primary" onclick="toggle('chemForm')">
+➕ إضافة كمية
+</button>
+
+<button onclick="printSec('chemicals')">
+🖨️ طباعة
+</button>
+
+</div>
+
+</div>
+
+<div class="notice">
+<b>الحساب:</b>
+الرصيد السابق + الكمية الجديدة − الكمية المستعملة = الرصيد المتبقي.
+</div>
+
+<div id="chemForm" class="card hidden">
+
+<div class="grid">
+
+<label>
+اسم المادة
+<input id="cname">
+</label>
+
+<label>
+الكمية الجديدة
+<input id="cqty" type="number" min="0" step="any">
+</label>
 
 <label>
 الوحدة
@@ -3559,6 +3931,7 @@ if ('serviceWorker' in navigator) {
   مصدر المادة (من أين جاءت)
   <input id="csource" type="text"
     placeholder="مثلاً: مديرية التربية، شراء، تبرع...">
+</label>
 الحالة
 <select id="cstate">
 <option>متوفرة</option>
@@ -3720,7 +4093,7 @@ if ('serviceWorker' in navigator) {
 <span id="rno">غير محفوظ</span>
 &nbsp;
 <b>التاريخ:</b>
-  <span id="rdate"></span>
+<span id="rdate"></span>
 </p>
 
 <div class="no-print" style="border:1px solid #ccd6e2;border-radius:10px;padding:12px;margin:10px 0;background:#f8fbff">
@@ -3900,7 +4273,187 @@ if ('serviceWorker' in navigator) {
     </button>
 
   </div>
+
+  <div class="card">
+
+    <h3>📋 سجل الطلبات</h3>
+
+    <div class="notice">زر «➕ إلى التقرير» ينقل بيانات طلب الأستاذ إلى التقرير اليومي. بعد حفظ التقرير يصبح الطلب مرتبطًا به ويظهر رقم التقرير في سجل الطلبات.</div>
+
+    <div class="tablewrap">
+
+      <table>
+
+        <thead>
+
+```html
+<tr>
+  <th>الأستاذ</th>
+  <th>القسم</th>
+  <th>تاريخ الطلب</th>
+  <th>وقت الطلب</th>
+  <th>التجربة أو النشاط</th>
+  <th>الوسائل المطلوبة</th>
+  <th>ملاحظة</th>
+  <th class="no-print">إجراء</th>
+</tr>
+```
+
+        </thead>
+
+        <tbody id="reqBody"></tbody>
+
+      </table>
+
+    </div>
+
   </div>
+
+</section>
+
+
+<section id="safety" class="section">
+
+<h2>🦺 السلامة</h2>
+
+<div class="card">
+
+<ul>
+
+<li>استعمال وسائل الوقاية المناسبة.</li>
+
+<li>عدم الأكل أو الشرب داخل المخبر.</li>
+
+<li>فحص التجهيزات الكهربائية قبل الاستعمال.</li>
+
+<li>احترام تعليمات المواد الكيميائية.</li>
+
+<li>إبقاء مخارج النجدة والممرات خالية.</li>
+
+<li>التبليغ عن أي حادث أو خلل.</li>
+
+<li>حفظ المواد الكيميائية في أماكنها المناسبة.</li>
+
+<li>عدم استعمال جهاز معطل.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+
+<section id="various" class="section">
+
+<div class="head">
+
+<h2>🧪 منوعات ومشاريع التلاميذ</h2>
+
+<button class="primary" onclick="toggle('projForm')">
+➕ إضافة مشروع
+</button>
+
+</div>
+
+<div id="projForm" class="card hidden">
+
+<div class="grid">
+
+<label>
+عنوان المشروع
+<input id="ptitle">
+</label>
+
+<label>
+التلاميذ
+<input id="pstudents">
+</label>
+
+<label>
+القسم
+<input id="pclass">
+</label>
+
+<label>
+التاريخ
+<input id="pdate" type="date">
+</label>
+
+<label>
+النوع
+<select id="ptype">
+<option>مشروع علمي</option>
+<option>تجربة تطبيقية</option>
+<option>بيئة وإعادة تدوير</option>
+<option>فيزياء</option>
+<option>إعلام آلي</option>
+<option>مسابقة</option>
+</select>
+</label>
+
+<label>
+الوصف
+<textarea id="pdesc"></textarea>
+</label>
+
+</div>
+
+<div class="actions">
+
+<button class="primary" onclick="addProject()">
+💾 حفظ
+</button>
+
+<button onclick="toggle('projForm')">
+إلغاء
+</button>
+
+</div>
+
+</div>
+
+<div class="tablewrap">
+
+<table>
+
+<thead>
+<tr>
+<th>المشروع</th>
+<th>التلاميذ</th>
+<th>القسم</th>
+<th>التاريخ</th>
+<th>النوع</th>
+<th>الوصف</th>
+<th class="no-print">إجراء</th>
+</tr>
+</thead>
+
+<tbody id="projBody"></tbody>
+
+</table>
+
+</div>
+
+</section>
+
+
+<section id="other" class="section">
+
+<div class="head">
+
+<h2>🎧 الصوتيات والسمعيات البصرية</h2>
+
+<div class="actions">
+
+<button class="primary" onclick="toggle('avForm')">
+➕ إضافة سجل
+</button>
+
+<button onclick="printSec('other')">
+🖨️ طباعة
+</button>
+
+</div>
 
 </div>
 
@@ -4080,7 +4633,7 @@ onchange="restore(event)"
 
     <input
       type="file"
-        id="labScheduleFile"
+      id="labScheduleFile"
      accept=".doc,.docx,.pdf,image/*,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/pdf"
     >
 
@@ -4158,7 +4711,7 @@ onchange="restore(event)"
   </div>
 
 </section>
-
+  
 <!-- قسم الفواتير -->
 <section id="invoices" class="section">
 
@@ -4260,7 +4813,8 @@ onchange="restore(event)"
 <footer>
 منصة المخبري — متوسطة قايد أحمد – غليزان
 </footer>
-  <script>
+
+<script>
  const KEY='LAB_PLATFORM_FINAL_V4';
 
 const CATS=[
@@ -4443,7 +4997,7 @@ function esc(v){
     .replace(/>/g,'&gt;')
     .replace(/"/g,'&quot;')
     .replace(/'/g,'&#039;');
-  }
+}
 
 function today(){
   return new Date().toISOString().slice(0,10);
@@ -4618,7 +5172,8 @@ function renderInventory(){
       <td>${esc(x.category)}</td>
 
       <td>${esc(x.quantity)}</td>
-        <td>${esc(x.condition)}</td>
+
+      <td>${esc(x.condition)}</td>
 
       <td>${esc(x.location)}</td>
 
@@ -4798,7 +5353,7 @@ function renderChem() {
     };
 
     const rows = sortedUses.map(({ u, index }) => {
-            const teacher = u.teacher ?? u.used_by ?? u.teacher_name ?? '';
+      const teacher = u.teacher ?? u.used_by ?? u.teacher_name ?? '';
       const className = u.class_name ?? u.className ?? u.class ?? '';
       const experiment = u.experiment ?? u.experiment_name ?? '';
       const date = u.date ?? u.chemical_date ?? u.report_date ?? '';
@@ -4978,7 +5533,7 @@ async function addChem(){
     type: 'add',
     qty: qty,
     unit: unit || remote?.unit || local?.unit || '',
-        source: source,
+    source: source,
     date: date,
     time: nowTime(),
     remaining: remaining
@@ -5158,7 +5713,7 @@ async function addChemStock(cid) {
   if (!Number.isFinite(q) || q <= 0) return;
 
   if (q > remainingNow) {
-        alert("الكمية المنتهية أكبر من الكمية المتبقية.");
+    alert("الكمية المنتهية أكبر من الكمية المتبقية.");
     return;
   }
 
@@ -5338,7 +5893,7 @@ async function editChemUse(cid, index) {
   }
 
   const old = { ...uses[index] };
-    const type = old.type || 'use';
+  const type = old.type || 'use';
 
   // تحديد نوع العملية
   const isAddition = type === 'add' || type === 'purchase';
@@ -5518,7 +6073,8 @@ async function editChemUse(cid, index) {
     alert('فشل تعديل العملية: ' + error.message);
     return;
   }
-      // تحديث البيانات المحلية
+
+  // تحديث البيانات المحلية
   c.uses = Array.isArray(saved.uses) ? saved.uses : uses;
   c.total = Number(saved.total_quantity || 0);
   c.remaining_quantity = Number(saved.remaining_quantity || 0);
@@ -5697,7 +6253,7 @@ async function delChem(cid){
   save();
 
   alert('تم حذف المادة من قاعدة البيانات');
-  }
+}
 
 
 /* =========================
@@ -5813,7 +6369,7 @@ const schedule = getLabSchedule();
       const reportNumber = firstNumber + i;
       const reportId = crypto.randomUUID();
 
-
+     
 const rowsToSave = item.rows.map(x => ({
   teacher: x.teacher || '',
   class_name: x.class_name || '',
@@ -5876,7 +6432,12 @@ const rowsToSave = item.rows.map(x => ({
     if(button) button.disabled = false;
   }
 }
-      function getRequestTag(requestId){
+
+
+
+
+
+function getRequestTag(requestId){
   return requestId ? `[[REQUEST_ID:${requestId}]]` : '';
 }
 
@@ -6052,7 +6613,7 @@ function addDailyRow(rowFromRequest = null) {
   }
 
   const editing =
-         !rowFromRequest &&
+    !rowFromRequest &&
     Number.isInteger(editingDailyRowIndex) &&
     editingDailyRowIndex >= 0 &&
     editingDailyRowIndex < dailyRows.length;
@@ -6232,7 +6793,7 @@ async function syncDailyChemicalUsage(reportId, rows){
   if(error){
     console.error('خطأ مزامنة استعمال المواد:', error);
        alert(
-           '❌ تعذرت مزامنة استهلاك المواد الكيميائية.\n' +
+      '❌ تعذرت مزامنة استهلاك المواد الكيميائية.\n' +
       error.message +
       '\nلم يتم تأكيد تحديث المخزون. لا تعاود الحفظ أو الخصم قبل مراجعة الخطأ.'
     );
@@ -6282,7 +6843,7 @@ async function saveDaily(){
     needs
   });
 
-
+ 
   if(!ok)return;
 
   const chemicalSyncOK = await syncDailyChemicalUsage(reportId, dailyRows);
@@ -6412,7 +6973,8 @@ async function saveDailyToSupabase(opts = {}) {
 
     oldRows = data || [];
   }
-        // إذا كان تعديلًا، نحذف الصفوف القديمة بعد الاحتفاظ بنسخة منها.
+
+  // إذا كان تعديلًا، نحذف الصفوف القديمة بعد الاحتفاظ بنسخة منها.
   if (oldReportId || oldReportNumber) {
     let deleteQuery = supabaseClient
       .from('daily_reports')
@@ -6590,7 +7152,8 @@ function renderSavedDaily(){
 }
 
 function updateDailyOfficial(){
-    const number=getDailyNumberValue();
+  const report=editingDailyId ? db.daily.find(x=>x.id===editingDailyId) : null;
+  const number=getDailyNumberValue();
   const date=document.getElementById('ddate')?.value || '';
   const general=document.getElementById('dgen')?.value || '';
   const needs=document.getElementById('dneeds')?.value || '';
@@ -6644,8 +7207,8 @@ function editDaily(id){
 
   if(!Array.isArray(report.rows) || report.rows.length === 0){
     alert(
-      '⚠️ التقرير موجود، لكن صفوفه فارغة في البيانات المحمّلة.\\n' +
-      'لن نبدأ التعديل حتى لا نفقد المحتوى.\\n' +
+      '⚠️ التقرير موجود، لكن صفوفه فارغة في البيانات المحمّلة.\n' +
+      'لن نبدأ التعديل حتى لا نفقد المحتوى.\n' +
       'افتح Console وأرسل لي نتيجة: التقرير المحدد للتعديل.'
     );
     return;
@@ -6676,7 +7239,7 @@ async function deleteDaily(id) {
   if (!confirm(
     'هل أنت متأكد من حذف التقرير رقم ' +
     (report.report_number || report.number || '') +
-    '؟\\nسيتم إلغاء استهلاك المواد الكيميائية المرتبط به أيضًا.'
+    '؟\nسيتم إلغاء استهلاك المواد الكيميائية المرتبط به أيضًا.'
   )) return;
 
   const reportId = report.report_id;
@@ -6696,7 +7259,7 @@ async function deleteDaily(id) {
   if (readError) {
     console.error(readError);
     alert(
-      '❌ تعذرت قراءة التقرير؛ لم يُحذف شيء.\\n' +
+      '❌ تعذرت قراءة التقرير؛ لم يُحذف شيء.\n' +
       readError.message
     );
     return;
@@ -6722,9 +7285,9 @@ async function deleteDaily(id) {
   if (syncError) {
     console.error('تعذر إلغاء استهلاك المواد:', syncError);
     alert(
-      '❌ تعذر إلغاء استهلاك المواد الكيميائية.\\n' +
+      '❌ تعذر إلغاء استهلاك المواد الكيميائية.\n' +
       syncError.message +
-      '\\nلم يُحذف التقرير.'
+      '\nلم يُحذف التقرير.'
     );
     return;
   }
@@ -6741,9 +7304,9 @@ async function deleteDaily(id) {
     console.error('خطأ حذف التقرير:', deleteError);
 
     alert(
-      '⚠️ تعذر تأكيد حذف التقرير.\\n' +
+      '⚠️ تعذر تأكيد حذف التقرير.\n' +
       (deleteError?.message || 'لم تُحذف أي صفوف.') +
-      '\\nتحقق من التقرير وأرصدة المواد قبل إعادة المحاولة.'
+      '\nتحقق من التقرير وأرصدة المواد قبل إعادة المحاولة.'
     );
 
     await loadChemicalsFromSupabase();
@@ -6770,7 +7333,7 @@ async function deleteDaily(id) {
   // تحديث أرصدة المواد والطلبات
   await loadChemicalsFromSupabase();
   await renderRequests();
-     await updateRequestsNotification();
+  await updateRequestsNotification();
 
   alert('✅ تم حذف التقرير وإلغاء استهلاك مواده بنجاح.');
 }
@@ -6950,7 +7513,8 @@ function applyReportColumnWidths() {
   table.style.tableLayout = 'fixed';
   table.style.width = '100%';
 }
-  function adjustReportColumn(index, change) {
+
+function adjustReportColumn(index, change) {
   const donor = index === 5 ? 4 : 5;
 
   if (reportColumnWidths[index] + change < 4 ||
@@ -7129,7 +7693,8 @@ function addProject(){
 
 
 function renderProjects(){
-          document.getElementById('projBody').innerHTML=
+
+  document.getElementById('projBody').innerHTML=
     db.projects.map(x=>`
 
       <tr>
@@ -7307,7 +7872,8 @@ function backup(){
   a.download=
     'منصة-المخبري-نسخة-احتياطية-'+
     today()+'.json';
-          document.body.appendChild(a);
+
+  document.body.appendChild(a);
 
   a.click();
 
@@ -7470,7 +8036,7 @@ async function updateRequestsNotification(){
 document.addEventListener(
   'DOMContentLoaded',
   async ()=>{
-
+        
 
 const dates=[
       'idate',
@@ -7486,7 +8052,8 @@ const dates=[
       const e=document.getElementById(x);
 
       if(e)e.value=today();
-           });
+
+    });
 
     const times=[
       'dtime',
@@ -7506,7 +8073,7 @@ const dates=[
     renderStats();
   }
 );
-
+ 
 
 function addInvoiceItem() {
   const target = document.getElementById('invoiceTarget').value;
@@ -7616,7 +8183,7 @@ function removeInvoiceItem(index) {
   invoicePurchaseItems.splice(index, 1);
   renderInvoiceItems();
 }
-
+ 
 // ========================================
 // قوائم المشتريات السنوية
 // ========================================
@@ -7666,7 +8233,8 @@ async function loadPurchaseList() {
         });
       });
     });
-          const title = type === 'inventory'
+
+    const title = type === 'inventory'
       ? 'قائمة مشتريات العتاد والتجهيزات'
       : 'قائمة مشتريات المحاليل والمواد الكيميائية';
 
@@ -7821,118 +8389,6 @@ function printPurchaseList() {
           body { padding: 0; }
         }
       </style>
-      <style>
-@media screen and (max-width:768px) {
-
-  /* إلغاء العرض الكبير السابق */
-  #daily .official .tablewrap,
-  #requests .tablewrap {
-    width:100% !important;
-    max-width:100% !important;
-    overflow:visible !important;
-  }
-
-  #daily .official .tablewrap table,
-  #requests .tablewrap table {
-    display:block !important;
-    width:100% !important;
-    min-width:0 !important;
-    max-width:100% !important;
-    table-layout:auto !important;
-    overflow:visible !important;
-  }
-
-  /* تحويل رؤوس الجداول إلى بطاقات */
-  #daily .official thead,
-  #requests thead {
-        display:none !important;
-  }
-
-  #daily .official tbody,
-  #requests tbody {
-    display:block !important;
-    width:100% !important;
-  }
-
-  #daily .official tbody tr,
-  #requests tbody tr {
-    display:block !important;
-    width:100% !important;
-    margin-bottom:14px !important;
-    padding:8px !important;
-    background:#fff !important;
-    border:1px solid #d8e5ef !important;
-    border-radius:12px !important;
-    box-shadow:0 3px 10px #00000010 !important;
-  }
-
-  #daily .official tbody td,
-  #requests tbody td {
-    display:flex !important;
-    align-items:flex-start !important;
-    justify-content:space-between !important;
-    gap:8px !important;
-    width:100% !important;
-    min-width:0 !important;
-    padding:9px 5px !important;
-    border:0 !important;
-    border-bottom:1px solid #edf1f5 !important;
-    white-space:normal !important;
-    overflow-wrap:anywhere !important;
-    text-align:right !important;
-    font-size:13px !important;
-  }
-
-  #daily .official tbody td::before,
-  #requests tbody td::before {
-    flex:0 0 34% !important;
-    font-weight:bold !important;
-    color:#087eaa !important;
-  }
-
-  /* عناوين التقرير */
-  #daily .official tbody td:nth-child(1)::before {content:"الأستاذ";}
-  #daily .official tbody td:nth-child(2)::before {content:"القسم";}
-  #daily .official tbody td:nth-child(3)::before {content:"التاريخ";}
-  #daily .official tbody td:nth-child(4)::before {content:"الوقت";}
-  #daily .official tbody td:nth-child(5)::before {content:"التجربة";}
-  #daily .official tbody td:nth-child(6)::before {content:"الأدوات";}
-  #daily .official tbody td:nth-child(7)::before {content:"المواد الكيميائية";}
-  #daily .official tbody td:nth-child(8)::before {content:"إجراء";}
-  #daily .official tbody td:nth-child(9)::before {content:"ملاحظة";}
-
-  /* عناوين الطلبات */
-  #requests tbody td:nth-child(1)::before {content:"الأستاذ";}
-  #requests tbody td:nth-child(2)::before {content:"القسم";}
-  #requests tbody td:nth-child(3)::before {content:"تاريخ الطلب";}
-  #requests tbody td:nth-child(4)::before {content:"وقت الطلب";}
-  #requests tbody td:nth-child(5)::before {content:"التجربة أو النشاط";}
-  #requests tbody td:nth-child(6)::before {content:"الوسائل المطلوبة";}
-  #requests tbody td:nth-child(7)::before {content:"ملاحظة";}
-  #requests tbody td:nth-child(8)::before {content:"إجراء";}
-
-  #daily .official tbody td input,
-  #daily .official tbody td select,
-  #requests tbody td input,
-  #requests tbody td select {
-    min-width:0 !important;
-    max-width:65% !important;
-  }
-
-  #daily .official,
-  #requests .card {
-    width:100% !important;
-    max-width:100% !important;
-    overflow:hidden !important;
-    padding:10px !important;
-  }
-
-  #daily .official .signatures {
-    gap:4px !important;
-    font-size:11px !important;
-  }
-}
-</style>
     </head>
     <body>
       <h3>الجمهورية الجزائرية الديمقراطية الشعبية</h3>
@@ -7954,7 +8410,7 @@ function printPurchaseList() {
 
 </script> 
  <script>
-
+   
 
 async function saveInvoice() {
   const number = document.getElementById('invoiceNumber').value.trim();
@@ -8041,7 +8497,9 @@ async function saveInvoice() {
     uploadedPath = uploadData.path;
     finalImagePath = uploadedPath;
   }
-  // التأكد من وجود فئة لكل تجهيز قبل حفظ الفاتورة
+
+
+// التأكد من وجود فئة لكل تجهيز قبل حفظ الفاتورة
 for (const item of invoicePurchaseItems) {
   if (item.target === 'inventory' && !item.category) {
     alert('التجهيز "' + item.name + '" لا يحتوي على فئة. احذف البند وأعد إضافته بعد اختيار الفئة.');
@@ -8166,9 +8624,9 @@ async function loadInvoices() {
   const cards = await Promise.all(data.map(async invoice => {
     let imageUrl = '';
 
-
-
-
+    
+    
+    
     if (invoice.image_path) {
       const { data: imageData, error: imageError } =
         await supabaseClient.storage
@@ -8203,7 +8661,7 @@ async function loadInvoices() {
   </button>
 ` : invoice.inventory_applied ? `
   <span style="color:green;font-weight:bold">
-      ✔ تمت إضافة المعدات إلى المخزون
+    ✔ تمت إضافة المعدات إلى المخزون
   </span>
 ` : ''}
 </div>
@@ -8383,7 +8841,8 @@ async function loginUser(){
   const email=document.getElementById("loginEmail").value.trim();
   const password=document.getElementById("loginPassword").value;
   const message=document.getElementById("loginMessage");
-    if(!email || !password){
+
+  if(!email || !password){
     message.textContent="أدخل البريد الإلكتروني وكلمة المرور";
     return;
   }
@@ -8562,7 +9021,8 @@ async function adminSetTeacherActive(teacherId, isActive) {
     );
 
     if (error) throw error;
-        alert('تم ' + action + ' الحساب بنجاح.');
+
+    alert('تم ' + action + ' الحساب بنجاح.');
     await loadTeachersList();
 
   } catch (error) {
@@ -8573,7 +9033,7 @@ async function adminSetTeacherActive(teacherId, isActive) {
 
 
 </script> 
-
+  
  <script>
 async function logoutUser(){
   await supabaseClient.auth.signOut();
@@ -8583,10 +9043,10 @@ async function logoutUser(){
 <script>
 
 </script>  
+ 
+  
 
-
-
-
+ 
 
 <script>
 /* =========================
@@ -8711,7 +9171,10 @@ async function executeRequest(id){
   await renderRequests();
   await updateRequestsNotification();
 }
-  async function deleteRequest(id) {
+
+
+
+async function deleteRequest(id) {
   console.log('حذف الطلب، المعرّف:', id);
 
   if (!confirm('هل تريد حذف هذا الطلب نهائيًا؟')) return;
@@ -8785,7 +9248,7 @@ async function renderRequests(){
 
         <div style="min-width:190px">
 
-
+          
 <strong>💬 الرد على الأستاذ</strong>
 
 <textarea
@@ -8870,7 +9333,8 @@ async function saveRequestReply(id){
   alert('✅ تم حفظ الرد والملاحظات بنجاح.');
   await renderRequests();
 }
-    /* ===== وظائف استعمال زمن المخبر ===== */
+
+  /* ===== وظائف استعمال زمن المخبر ===== */
 
 
 const LAB_SCHEDULE_KEY = "LAB_SCHEDULE_V1";
@@ -8971,7 +9435,8 @@ async function loadLabScheduleFromSupabase() {
     }
   }
 }
-  async function addLabSchedule() {
+
+async function addLabSchedule() {
   const teacher = document.getElementById("lsTeacher").value.trim();
   const subject = document.getElementById("lsSubject").value;
   const className = document.getElementById("lsClass").value.trim();
@@ -9050,7 +9515,8 @@ async function loadLabScheduleFromSupabase() {
     alert("تعذر حفظ الحصة: " + (e.message || "تحقق من الاتصال"));
   }
 }
-  function renderLabSchedule() {
+
+function renderLabSchedule() {
   const body = document.getElementById("labScheduleBody");
   if (!body) return;
 
@@ -9124,7 +9590,8 @@ async function deleteLabSchedule(id) {
 }
 
 loadLabScheduleFromSupabase();
-  /* إظهار ملف استعمال الزمن المحفوظ في Supabase */
+
+/* إظهار ملف استعمال الزمن المحفوظ في Supabase */
 
 async function showSavedLabScheduleFile() {
   const info = document.getElementById("labScheduleFileInfo");
@@ -9169,7 +9636,7 @@ async function showSavedLabScheduleFile() {
 }
 
 showSavedLabScheduleFile();
-
+  
 
 document.getElementById("labScheduleFile").addEventListener("change", async function () {
   const file = this.files && this.files[0];
@@ -9252,7 +9719,7 @@ document.getElementById("labScheduleFile").addEventListener("change", async func
         const foundDay = normalizeDay(cells[0]);
         if (foundDay) currentDay = foundDay;
 
-
+       
 const timeIndex = cells.findIndex(cell =>
   timePattern.test(cell)
 );
@@ -9273,7 +9740,369 @@ console.log("صف استعمال الزمن:", {
   cells: cells,
   rooms: roomCells
 });
-                th, td {
+
+
+
+        roomCells.forEach((value, index) => {
+          if (!value || /^[\s—–-]+$/.test(value)) return;
+
+          const match = value.match(/^([1-4]\s*م\s*\d+)\s*(.*)$/);
+          if (!match) return;
+
+          const teacher = match[2].trim();
+          if (!teacher) return;
+
+          extractedLessons.push({
+            day: currentDay,
+            start: start,
+            end: end,
+            className: match[1].replace(/\s+/g, ""),
+            teacher: teacher,
+            lab: roomNames[index],
+            subject: ""
+          });
+        });
+      });
+    });
+
+    window.extractedLabSchedulePreview = extractedLessons;
+
+    const count = document.createElement("p");
+    count.textContent =
+      "عدد الحصص المستخرجة: " + extractedLessons.length +
+      " — المادة غير موجودة في ملف Word.";
+    preview.appendChild(count);
+
+    const resultTable = document.createElement("table");
+    resultTable.style.cssText =
+      "width:100%;border-collapse:collapse;direction:rtl;text-align:center;";
+
+    const thead = document.createElement("thead");
+    const headerRow = document.createElement("tr");
+
+    ["اليوم", "التوقيت", "الأستاذ", "القسم", "المخبر أو الورشة"].forEach(title => {
+      const th = document.createElement("th");
+      th.textContent = title;
+      th.style.cssText = "border:1px solid #555;padding:6px;";
+      headerRow.appendChild(th);
+    });
+
+    thead.appendChild(headerRow);
+    resultTable.appendChild(thead);
+
+    const tbody = document.createElement("tbody");
+
+    extractedLessons.forEach(lesson => {
+      const row = document.createElement("tr");
+
+      [
+        lesson.day,
+        lesson.start + " - " + lesson.end,
+        lesson.teacher,
+        lesson.className,
+        lesson.lab
+      ].forEach(value => {
+        const cell = document.createElement("td");
+        cell.textContent = value;
+        cell.style.cssText = "border:1px solid #555;padding:6px;";
+        row.appendChild(cell);
+      });
+
+      tbody.appendChild(row);
+    });
+
+    resultTable.appendChild(tbody);
+    preview.appendChild(resultTable);
+
+    const saveButton = document.createElement("button");
+    saveButton.textContent = "💾 حفظ استعمال الزمن في قاعدة البيانات";
+    saveButton.type = "button";
+    saveButton.style.cssText =
+      "display:block;margin:15px auto;padding:12px 20px;background:#198754;color:white;border:0;border-radius:8px;cursor:pointer;font-size:16px;";
+
+    saveButton.disabled = extractedLessons.length === 0;
+
+    saveButton.addEventListener("click", async function () {
+      if (!extractedLessons.length) {
+        alert("لا توجد حصص لحفظها.");
+        return;
+      }
+
+      if (!confirm("سيتم حفظ " + extractedLessons.length +
+          " حصة في قاعدة البيانات. هل تريد المتابعة؟")) {
+        return;
+      }
+
+      saveButton.disabled = true;
+      saveButton.textContent = "⏳ جارٍ الحفظ...";
+
+      try {
+        const { data: userData, error: userError } =
+          await supabaseClient.auth.getUser();
+
+        if (userError || !userData.user) {
+          throw new Error("يرجى تسجيل الدخول إلى المنصة أولًا.");
+        }
+
+        const userId = userData.user.id;
+
+        const { data: existing, error: checkError } =
+          await supabaseClient
+           .from("lab_schedule_entries")
+            .select("id")
+            .eq("user_id", userId)
+            .limit(1);
+
+        if (checkError) throw checkError;
+
+        if (existing && existing.length > 0) {
+          throw new Error(
+            "توجد حصص محفوظة لهذا الحساب. أوقفنا الحفظ لتجنب التكرار."
+          );
+        }
+
+        const rows = extractedLessons.map(lesson => ({
+          user_id: userId,
+          teacher: lesson.teacher,
+         subject: lesson.subject || "",
+          class_name: lesson.className,
+          day: lesson.day,
+          start_time: lesson.start,
+          end_time: lesson.end,
+          lab: lesson.lab
+        }));
+
+        const { error: saveError } = await supabaseClient
+         .from("lab_schedule_entries")
+          .insert(rows);
+
+        if (saveError) throw saveError;
+
+        saveButton.textContent = "✅ تم حفظ استعمال الزمن";
+        alert("تم حفظ " + rows.length + " حصة بنجاح.");
+
+      } catch (error) {
+        console.error("خطأ في حفظ استعمال الزمن:", error);
+        alert("تعذر الحفظ: " + error.message);
+        saveButton.disabled = false;
+        saveButton.textContent = "💾 إعادة محاولة الحفظ";
+      }
+    });
+
+    preview.appendChild(saveButton);
+
+    if (extractedLessons.length === 0) {
+      count.textContent =
+        "لم يتم استخراج أي حصة. راجع تنسيق ملف Word.";
+    }
+
+    info.textContent =
+      "تمت قراءة الملف وعرض المعاينة فقط؛ لم يتم حفظ أي حصص.";
+
+  } catch (error) {
+    console.error("خطأ في قراءة ملف Word:", error);
+    info.textContent = "تعذرت قراءة الملف. تأكد أنه ملف DOCX صالح.";
+  }
+});
+function normalizeDailyRow(row){
+  const rawNote=row.note ?? row.notes ?? '';
+  return {
+    teacher:row.teacher ?? row.Teacher ?? '',
+    class_name:row.class_name ?? row['Class-name'] ?? '',
+    experiment:row.experiment ?? '',
+    equipment:row.equipment ?? '',
+    report_date:row.report_date ?? row.date ?? '',
+    report_time:row.report_time ?? row.time ?? '',
+    note:visibleDailyNote(rawNote),
+    status:row.status ?? (extractRequestId(rawNote) ? 'طلب من الأستاذ' : 'مكتمل'),
+    request_id:row.request_id ?? extractRequestId(rawNote) ?? null,
+    chemicals_used:Array.isArray(row.chemicals_used) ? row.chemicals_used : []
+  };
+}
+  const REPORT_COLS_DEFAULT=[9,7,9,6,20,20,15,14];
+let reportCols=[...REPORT_COLS_DEFAULT];
+
+function applyReportColumnWidths(){
+  const table=document.querySelector('#daily .official table');
+  if(!table)return;
+  const old=table.querySelector('colgroup');
+  if(old)old.remove();
+  const cols=document.createElement('colgroup');
+  const add=(w,noPrint)=>{
+    const c=document.createElement('col');
+    c.style.width=w+'%';
+    if(noPrint)c.className='no-print';
+    cols.appendChild(c);
+  };
+  reportCols.forEach((w,i)=>{
+    if(i===7)add(12,true);
+    add((w*0.88).toFixed(2));
+  });
+  table.insertBefore(cols,table.firstChild);
+  table.style.tableLayout='fixed';
+  table.style.width='100%';
+}
+
+function adjustReportColumn(index,change){
+  const donor=index===4?5:4;
+  if(reportCols[index]+change<4||
+     reportCols[index]+change>40||
+     reportCols[donor]-change<4)return;
+  reportCols[index]+=change;
+  reportCols[donor]-=change;
+  applyReportColumnWidths();
+}
+
+function resetReportColumnWidths(){
+  reportCols=[...REPORT_COLS_DEFAULT];
+  applyReportColumnWidths();
+}
+
+window.addEventListener('load', applyReportColumnWidths);
+</script>
+<script>
+let purchaseListPrintHTML = '';
+
+async function loadPurchaseList() {
+  const year = document.getElementById('purchaseSchoolYear').value;
+  const type = document.getElementById('purchaseListType').value;
+  const result = document.getElementById('purchaseListResult');
+
+  result.innerHTML = '⏳ جارٍ تحميل المشتريات...';
+
+  const startYear = Number(year.split('/')[0]);
+  const startDate = startYear + '-09-01';
+  const endDate = (startYear + 1) + '-08-31';
+
+  const { data, error } = await supabaseClient
+    .from('invoices')
+    .select('*')
+    .order('invoice_date', { ascending: true });
+
+  if (error) {
+    console.error(error);
+    result.innerHTML = 'تعذر تحميل الفواتير: ' + error.message;
+    return;
+  }
+
+  const invoices = (data || []).filter(invoice =>
+    invoice.invoice_date >= startDate &&
+    invoice.invoice_date <= endDate
+  );
+
+  const rows = [];
+  let grandTotal = 0;
+
+  invoices.forEach(invoice => {
+    const items = Array.isArray(invoice.items) ? invoice.items : [];
+
+    items.forEach(item => {
+      if (item.target !== type) return;
+
+      const qty = Number(item.qty || 0);
+      const unitPrice = Number(item.unitPrice || 0);
+      const total = Number(item.total ?? qty * unitPrice);
+
+      grandTotal += total;
+
+      rows.push({
+        date: invoice.invoice_date || '',
+        number: invoice.invoice_number || '',
+        supplier: invoice.supplier || '',
+        name: item.name || '',
+        qty,
+        unit: item.unit || '',
+        unitPrice,
+        total
+      });
+    });
+  });
+
+  const title = type === 'inventory'
+    ? 'قائمة مشتريات العتاد والتجهيزات'
+    : 'قائمة مشتريات المحاليل الكيميائية';
+
+  const money = value => Number(value).toLocaleString('fr-FR', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  });
+
+  const safe = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  })[ch]);
+
+  let tableRows = '';
+
+  rows.forEach((item, index) => {
+    tableRows += `
+      <tr>
+        <td>${index + 1}</td>
+        <td>${safe(item.date)}</td>
+        <td>${safe(item.number)}</td>
+        <td>${safe(item.supplier)}</td>
+        <td>${safe(item.name)}</td>
+        <td>${safe(item.qty)}</td>
+        <td>${safe(item.unit)}</td>
+        <td>${money(item.unitPrice)}</td>
+        <td>${money(item.total)}</td>
+      </tr>
+    `;
+  });
+
+  if (!rows.length) {
+    tableRows = `
+      <tr>
+        <td colspan="9">لا توجد مشتريات في هذه السنة الدراسية.</td>
+      </tr>
+    `;
+  }
+
+  purchaseListPrintHTML = `
+    <!DOCTYPE html>
+    <html lang="ar" dir="rtl">
+    <head>
+      <meta charset="UTF-8">
+      <title>${title}</title>
+      <style>
+        @page {
+          size: A4 landscape;
+          margin: 12mm;
+        }
+
+        body {
+          font-family: Arial, sans-serif;
+          direction: rtl;
+          color: #111;
+          padding: 10px;
+        }
+
+        .header {
+          text-align: center;
+          line-height: 1.8;
+          margin-bottom: 20px;
+        }
+
+        h2 {
+          text-align: center;
+          margin: 15px 0;
+        }
+
+        .year {
+          text-align: center;
+          margin-bottom: 20px;
+        }
+
+        table {
+          width: 100%;
+          border-collapse: collapse;
+          font-size: 12px;
+        }
+
+        th, td {
           border: 1px solid #333;
           padding: 8px 5px;
           text-align: center;
@@ -9344,7 +10173,6 @@ console.log("صف استعمال الزمن:", {
         <span>المستشار</span>
         <span>المدير</span>
       </div>
-
     </body>
     </html>
   `;
@@ -9409,7 +10237,7 @@ function printPurchaseList() {
   };
 }
 </script>
-
+  
 <script>
 function toggleMainMenu() {
   const menu = document.getElementById('mainNav');
@@ -9438,4 +10266,4 @@ function updateDashboardDate() {
 updateDashboardDate();
 </script>
 </body>
-    </html>
+</html> 
