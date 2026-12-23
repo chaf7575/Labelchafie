@@ -1,7 +1,6 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head> 
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>منصة المخبري</title>
@@ -151,20 +150,11 @@ textarea{min-height:80px}
   margin-top:15px
 }
 
-table {
-  width: 100%;
-  min-width: 0 !important;
-  border-collapse: collapse;
-  background: #fff;
-}
-
-@media screen and (max-width: 768px) {
-  table {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    overflow-x: auto;
-  }
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:800px;
+  background:#fff
 }
 
 th,td{
@@ -2534,9 +2524,9 @@ button[onclick*="Remove"] {
 @media screen and (max-width: 1000px) {
 
   /* إخفاء البطاقات المستقلة */
-#home .mobile-dashboard {
-  display: block !important;
-}
+  #home .mobile-dashboard {
+    display: none !important;
+  }
 
   /* إطار الصورة */
   #home .dashboard-wrap {
@@ -2556,25 +2546,25 @@ button[onclick*="Remove"] {
   }
 
   /* تكبير مساحة اللوحة */
-#home .dashboard-canvas {
-  position: relative !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-  aspect-ratio: 1648 / 928 !important;
-  overflow: hidden !important;
-  background: #dff5ff;
-}
+  #home .dashboard-canvas {
+    position: relative !important;
+    width: 200vw !important;
+    min-width: 200vw !important;
+    max-width: none !important;
+    aspect-ratio: 1648 / 928 !important;
+    overflow: hidden !important;
+    background: #dff5ff;
+  }
 
-/* الصورة الأصلية */
-#home .dashboard-canvas > img {
-  position: absolute !important;
-  inset: 0 !important;
-  display: block !important;
-  width: 100% !important;
-  height: 100% !important;
-  object-fit: contain !important;
-}
+  /* الصورة الأصلية */
+  #home .dashboard-canvas > img {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: fill !important;
+  }
 
   /* المحافظة على أماكن الأزرار */
   #home .dash-hotspot {
@@ -2628,64 +2618,6 @@ button[onclick*="Remove"] {
   }
 }
 
-/* تحسين عرض منصة المخبري على الهاتف */
-@media screen and (max-width: 768px) {
-
-  html, body {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: hidden !important;
-    margin: 0 !important;
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  .container {
-    width: 100% !important;
-    max-width: 100% !important;
-    padding: 10px !important;
-    margin: 0 auto !important;
-  }
-
-  img {
-    max-width: 100% !important;
-    height: auto;
-  }
-
-  table {
-    display: block;
-    max-width: 100%;
-    overflow-x: auto;
-  }
-
-  .card {
-    max-width: 100% !important;
-  }
-
-  input, select, textarea {
-    max-width: 100%;
-  }
-}
-@media screen and (max-width: 768px) {
-  html, body {
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    overflow-x: hidden !important;
-  }
-
-  body {
-    zoom: 1 !important;
-  }
-
-  .container, main, #mainContent {
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-  }
-}
 </style>
  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script> 
 <script>
@@ -2918,194 +2850,24 @@ td {
   background: #16a8c5;
 }
 
-
-@media (max-width: 768px) {
+@media(max-width:768px) {
   #mainNav {
-    display: none !important;
-  }
-
-  #mainNav.mobile-open {
-    display: flex !important;
-    flex-direction: column !important;
-    grid-template-columns: 1fr !important;
-    width: 100% !important;
-    gap: 8px !important;
-    padding: 10px !important;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    padding: 10px;
   }
 
   #mainNav button {
-    display: flex !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    min-height: 46px !important;
-    padding: 12px !important;
-    font-size: 15px !important;
-    text-align: right !important;
-    white-space: normal !important;
+    min-width: 0;
+    width: 100%;
+    padding: 12px 5px;
+    font-size: 13px;
   }
 }
 
-@media screen and (max-width: 768px) {
-  #home .dashboard-wrap,
-  #home .dashboard-canvas {
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-  }
-
-  #home .dashboard-canvas {
-    aspect-ratio: auto !important;
-    height: auto !important;
-  }
-
-  #home .mobile-dashboard {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-  }
-}
 </style>
 
-<link rel="manifest" href="manifest-admin.json">
-<link rel="icon" href="icon-admin.svg" type="image/svg+xml">
-<meta name="theme-color" content="#123b5d">
-<meta name="description" content="منصة المخبري لإدارة المخبر المدرسي">
-
-<script>
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js')
-      .then(() => console.log('تم تجهيز تطبيق منصة المخبري'))
-      .catch(error => console.error('خطأ في التطبيق:', error));
-  });
-}
-</script>
-<style>
-@media screen and (max-width: 768px) {
-  html, body {
-    width: 100% !important;
-    min-height: 100% !important;
-    height: auto !important;
-    overflow-x: hidden !important;
-    overflow-y: auto !important;
-  }
-
-  body {
-    position: relative !important;
-    font-size: 15px !important;
-  }
-
-  #app, main, .main, .container,
-  .main-content, .content, .page,
-  .section, .tab-content {
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-    max-height: none !important;
-    overflow: visible !important;
-  }
-
-  input, select, textarea, button {
-    max-width: 100% !important;
-    font-size: 16px !important;
-  }
-
-  img {
-    max-width: 100% !important;
-    height: auto !important;
-  }
-
-  table {
-    min-width: 0 !important;
-    width: 100% !important;
-    font-size: 12px !important;
-  }
-
-  .table-container, .table-responsive {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: auto !important;
-    overflow-y: visible !important;
-  }
-}
-</style>
- <style>
-@media (max-width: 768px) {
-
-  body {
-    overflow-x: hidden !important;
-    width: 100% !important;
-  }
-
-  .container {
-    width: 100% !important;
-    max-width: 100% !important;
-    padding: 8px !important;
-  }
-
-  #daily, #requests {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow: hidden !important;
-  }
-
-  #daily .head,
-  #requests .head {
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: stretch !important;
-    gap: 10px !important;
-  }
-
-  #daily .actions,
-  #requests .actions {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    width: 100% !important;
-  }
-
-  #daily .tablewrap,
-  #requests .tablewrap {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow-x: auto !important;
-    overflow-y: hidden !important;
-    -webkit-overflow-scrolling: touch;
-    direction: rtl;
-  }
-
-  #daily .tablewrap table {
-    display: table !important;
-    width: 1050px !important;
-    min-width: 1050px !important;
-    table-layout: auto !important;
-  }
-
-  #requests .tablewrap table {
-    display: table !important;
-    width: 900px !important;
-    min-width: 900px !important;
-    table-layout: auto !important;
-  }
-
-  #daily th, #daily td,
-  #requests th, #requests td {
-    white-space: normal !important;
-    overflow-wrap: anywhere !important;
-    font-size: 12px !important;
-    padding: 7px !important;
-  }
-
-  #daily .official {
-    width: 100% !important;
-    max-width: 100% !important;
-    overflow: hidden !important;
-    padding: 8px !important;
-  }
-}
-</style> 
 </head>
 <body>
 <script>
@@ -3206,12 +2968,7 @@ if ('serviceWorker' in navigator) {
     <svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4z M17 9a5 5 0 010 6 M19 6a9 9 0 010 12"/></svg>
     الصوتيات والسمعيات
   </button>
-  <button onclick="show('teachers')">
-    <svg viewBox="0 0 24 24">
-      <path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2 M9 11a4 4 0 100-8 4 4 0 000 8z M20 8v6 M23 11h-6"/>
-    </svg>
-    إدارة حسابات الأساتذة
-  </button>
+
   <button onclick="show('settings')">
     <svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 100 8 4 4 0 000-8z M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M19 5l-2 2 M7 17l-2 2"/></svg>
     الإعدادات
@@ -3223,33 +2980,6 @@ if ('serviceWorker' in navigator) {
 
 
 <div class="container">
- <section id="teachers" class="section">
-
-  <h2>👩‍🏫 إدارة حسابات الأساتذة</h2>
-
-  <div class="card">
-    <h3>إنشاء رمز دعوة لأستاذ جديد</h3>
-
-    <label>اسم الأستاذ</label>
-    <input id="newTeacherName" type="text"
-           placeholder="أدخل اسم الأستاذ">
-
-    <button onclick="createTeacherInviteFromAdmin()">
-      إنشاء رمز الدعوة
-    </button>
-
-    <div id="teacherInviteResult"></div>
-  </div>
-
-  <div class="card">
-    <h3>الأساتذة المسجلون</h3>
-    <button onclick="loadTeachersList()">
-      تحديث القائمة
-    </button>
-    <div id="teachersList">اضغطي تحديث القائمة.</div>
-  </div>
-
-</section> 
 
 
 
@@ -7461,12 +7191,6 @@ function printDaily() {
           text-align: center !important;
         }
       </style>
-      <meta name="theme-color" content="#123b5d">
-<meta name="description" content="منصة المخبري - إدارة المخابر المدرسية">
-
-<link rel="manifest" href="manifest-admin.json">
-<link rel="icon" href="icon-admin.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon-admin.svg">
     </head>
 
     <body>
@@ -8871,166 +8595,6 @@ await loadChemicalsFromSupabase();
   await updateRequestsNotification();
   renderAll();
 }
-
-// إنشاء رمز دعوة لأستاذ جديد
-
-
-async function createTeacherInviteFromAdmin() {
-  const name = document.getElementById('newTeacherName').value.trim();
-  const result = document.getElementById('teacherInviteResult');
-
-  if (!name) {
-    result.textContent = 'يرجى إدخال اسم الأستاذ.';
-    return;
-  }
-
-  result.textContent = 'جارٍ إنشاء رمز الدعوة...';
-
-  try {
-    const { data, error } = await supabaseClient.rpc(
-      'admin_create_teacher_invite',
-      { p_teacher_name: name }
-    );
-
-    if (error) throw error;
-
-    const code = String(data);
-    const link = 'https://chaf7575.github.io/Labelchafie/teacher.html';
-
-    const message =
-      'السلام عليكم أستاذ/ة ' + name + '،\n\n' +
-      'هذا رابط منصة المخبري الخاص بالأساتذة:\n' +
-      link + '\n\n' +
-      'رمز الدعوة الخاص بك: ' + code + '\n\n' +
-      'افتح الرابط، واختر إنشاء حساب جديد، ثم أدخل اسمك ورمز الدعوة، واختر رقم PIN خاصًا بك من 6 أرقام.\n\n' +
-      'ملاحظة: رمز الدعوة صالح لمدة 24 ساعة ويُستخدم مرة واحدة فقط.';
-
-    result.replaceChildren();
-
-    const info = document.createElement('p');
-    info.textContent =
-      'تم إنشاء رمز الدعوة للأستاذ ' + name + ': ' + code;
-    result.appendChild(info);
-
-    async function copyText(text, button, successText) {
-      try {
-        await navigator.clipboard.writeText(text);
-      } catch (error) {
-        const temp = document.createElement('textarea');
-        temp.value = text;
-        document.body.appendChild(temp);
-        temp.select();
-        document.execCommand('copy');
-        temp.remove();
-      }
-
-      button.textContent = successText;
-    }
-
-    const copyCode = document.createElement('button');
-    copyCode.textContent = '📋 نسخ رمز الدعوة';
-    copyCode.onclick = () =>
-      copyText(code, copyCode, '✅ تم نسخ الرمز');
-
-    const copyMessage = document.createElement('button');
-    copyMessage.textContent = '📩 نسخ الرسالة كاملة';
-    copyMessage.style.marginRight = '8px';
-    copyMessage.onclick = () =>
-      copyText(message, copyMessage, '✅ تم نسخ الرسالة');
-
-    result.appendChild(copyCode);
-    result.appendChild(copyMessage);
-
-    document.getElementById('newTeacherName').value = '';
-
-  } catch (error) {
-    console.error(error);
-    result.textContent = 'تعذر إنشاء رمز الدعوة: ' + error.message;
-  }
-}
-
-// عرض قائمة حسابات الأساتذة
-
-async function loadTeachersList() {
-  const list = document.getElementById('teachersList');
-  list.textContent = 'جارٍ تحميل قائمة الأساتذة...';
-
-  try {
-    const { data, error } = await supabaseClient.rpc('admin_list_teachers');
-    if (error) throw error;
-
-    list.replaceChildren();
-
-    if (!Array.isArray(data) || data.length === 0) {
-      list.textContent = 'لا توجد حسابات أساتذة مسجلة.';
-      return;
-    }
-
-    data.forEach((teacher, index) => {
-      const item = document.createElement('div');
-      item.className = 'card';
-
-      const name = document.createElement('strong');
-      name.textContent = (index + 1) + '- ' + teacher.teacher_name;
-
-      const status = document.createElement('p');
-      status.textContent = teacher.is_active
-        ? '🟢 الحساب مفعّل'
-        : '🟠 الحساب بانتظار التفعيل أو معطّل';
-
-      const date = document.createElement('p');
-      date.textContent = teacher.created_at
-        ? 'تاريخ التسجيل: ' +
-          new Date(teacher.created_at).toLocaleDateString('ar-DZ')
-        : '';
-
-      const button = document.createElement('button');
-      button.textContent = teacher.is_active
-        ? '🔒 تعطيل الحساب'
-        : '✅ تفعيل الحساب';
-
-      button.onclick = () =>
-        adminSetTeacherActive(teacher.id, !teacher.is_active);
-
-      item.appendChild(name);
-      item.appendChild(status);
-      item.appendChild(date);
-      item.appendChild(button);
-
-      list.appendChild(item);
-    });
-
-  } catch (error) {
-    console.error(error);
-    list.textContent = 'تعذر تحميل قائمة الأساتذة: ' + error.message;
-  }
-}
-
-async function adminSetTeacherActive(teacherId, isActive) {
-  const action = isActive ? 'تفعيل' : 'تعطيل';
-
-  if (!confirm('هل تريدين ' + action + ' حساب هذا الأستاذ؟')) return;
-
-  try {
-    const { error } = await supabaseClient.rpc(
-      'admin_set_teacher_active',
-      {
-        p_teacher_id: teacherId,
-        p_is_active: isActive
-      }
-    );
-
-    if (error) throw error;
-
-    alert('تم ' + action + ' الحساب بنجاح.');
-    await loadTeachersList();
-
-  } catch (error) {
-    console.error(error);
-    alert('تعذر ' + action + ' الحساب: ' + error.message);
-  }
-}
-
 
 </script> 
   
